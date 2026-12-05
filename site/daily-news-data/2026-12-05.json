@@ -1,0 +1,509 @@
+{
+  "headlines": [
+    {
+      "title": "AI is connecting names and faces across a patchwork of Holocaust records",
+      "url": "https://www.washingtonpost.com/world/2026/12/05/ai-is-connecting-names-faces-across-patchwork-holocaust-records/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 10:00:00 +0000",
+      "summary": "After an AI agent helped him discover his father had a half-sister who died in a ghetto, a Jerusalem teacher broadened his search for buried history.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "U.S. military jet goes down near Iran; pilot is safely rescued",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 04:12:56 +0000",
+      "summary": "The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/plane-flies-over-cuba-dropping-leaflets-that-challenge-communist-rule/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 01:03:42 +0000",
+      "summary": "Steve Mylrea had said he wanted to “liberate Cuba.” He brought his dog, Mexicali.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Eisenkot rebuffs 11th-hour unity government push by Netanyahu",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/eisenkot-rebuffs-11th-hour-unity-government-push-by-netanyahu/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 04 Dec 2026 21:00:01 +0000",
+      "summary": "As his deadline to form a new Israeli government approaches, opposition leader Gadi Eisenkot is still in talks with the ultra-Orthodox United Torah Judaism party.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "The Duterte dynasty is on trial, in Manila and The Hague",
+      "url": "https://www.washingtonpost.com/world/2026/12/04/duterte-dynasty-is-trial-manila-hague/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 04 Dec 2026 17:33:45 +0000",
+      "summary": "Philippine Vice President Sara Duterte-Carpio took the stand in her impeachment trial Friday as her father, former president Rodrigo Duterte, faces the International Criminal Court.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Iran claims another US F-16 shot down US jet near Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-05",
+      "summary": "Iran's military command says data from its air defence systems shows another US F-16 shot down US jet near Hormuz.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2018/06/56681af6759d4c2f811774bd4f794f7e_18.jpeg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+      "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-05",
+      "summary": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b13ccc761419-1796459719.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+      "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-05",
+      "summary": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13bb3b-1796455227.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-05",
+      "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13a83caedc-1796450364.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-05",
+      "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T214950Z_632975939_RC281PA6TV5R_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1796442387.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 05 Dec 2026 05:02:00 -0500",
+      "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1200x674+0+0/resize/1200x674!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2Fd9%2F2e6bc0934b27867575a4afadf6a3%2F120426-quilt-gif-128.gif"
+    },
+    {
+      "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 05 Dec 2026 05:00:00 -0500",
+      "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health coverage for 40,000 Bostonians is at stake, city officials say.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2Ff8%2F845a639d42e88440518cab30c52c%2Fimg-3929.jpeg"
+    },
+    {
+      "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+      "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 05 Dec 2026 05:00:00 -0500",
+      "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb3%2Ffb%2Fa417cafc4df09c52863cd847638b%2Fap26241829259454.jpg"
+    },
+    {
+      "title": "For some patients, psychedelic treatment brings new troubles",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 05 Dec 2026 05:00:00 -0500",
+      "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3750+0+0/resize/5000x3750!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F65%2Fb28bd36643d8b6b1918201db5327%2Fhbarczyk-npr-psychedelics-finalrev1.jpg"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 05 Dec 2026 00:33:26 -0500",
+      "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5422x3614+0+0/resize/5422x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F56%2F4c%2F272151c149d39393882e01bbe9af%2Fap26339025586099.jpg"
+    },
+    {
+      "title": "China's growth a reference point for the Global South",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b11fff9e4b03ebf851a0335.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "China has achieved \"very high human development\" status on the Human Development Index, or HDI, for the first time, a United Nations report revealed Tuesday. Experts highlight this milestone as validating the nation's people-centered development path and offering a reference point for the Global South.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/04/6b11fff8e4b03ebf7464eaa7.jpeg"
+    },
+    {
+      "title": "UAE withdraws from Quad on Sudan crisis",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b121c2be4b03ebf851a0443.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "ABU DHABI — The United Arab Emirates announced on Wednesday its decision to withdraw from the Quad, a US-led peace group, on Sudan with immediate effect, citing disputes over the priorities for resolving the conflict in the northeastern African country.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/04/6b121c2be4b03ebf7464ef19.jpeg"
+    },
+    {
+      "title": "Palestinian bread gains global heritage recognition",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b12167de4b03ebf851a03f4.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "CAIRO — A traditional Palestinian sesame bread made its way into UNESCO's Intangible Cultural Heritage list on Wednesday, joining a roster of more than 840 traditions recognized by the United Nations cultural agency.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/04/6b12167ce4b03ebf7464ee29.png"
+    },
+    {
+      "title": "Rubio warns Ukraine conflict could spread",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b121c43e4b03ebf851a0448.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "BRUSSELS — US Secretary of State Marco Rubio warned on Wednesday that the conflict in Ukraine could spread to other countries as both sides look for ways to break a stalemate on the battlefield.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/04/6b121c43e4b03ebf7464ef29.jpeg"
+    },
+    {
+      "title": "EU countries agree to tighten visa rules for Russians",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b11ac18e4b03ebf851a02e4.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "BRUSSELS -- European Union (EU) countries agreed to step up screening of Russian nationals applying for visas and issue fewer visas, Ireland's Minister for Justice, Home Affairs and Migration Jim O'Callaghan said Thursday.",
+      "thumbnailUrl": "https://www.chinadaily.com.cn/image_e/2020/logo21.jpg"
+    },
+    {
+      "title": "Parliament Winter Session from December 21 to 30; Christmas holiday to be taken care of: Rijiju",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-05T06:21:17.000Z",
+      "summary": "Parliament to hold a brief Winter Session, Dec 21-30, 2026, with Christmas holiday considerations and focus on national issues.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/h8mntj/article71780109.ece/alternates/LANDSCAPE_1200/20261203060L.jpg"
+    },
+    {
+      "title": "Counting underway for repolling in Patiala MC, Dharamkot, Baghapurana municipal councils in Punjab",
+      "url": "https://www.thehindu.com/news/national/punjab/counting-underway-for-repolling-in-patiala-mc-dharamkot-baghapurana-municipal-councils-in-punjab/article71780094.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-05T06:04:16.000Z",
+      "summary": "Repolling underway in Patiala, Dharamkot, and Baghapurana MCs; turnout shown, 165 candidates across 30 Patiala wards amid SC-ordered elections.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/z4lgdi/article71780106.ece/alternates/LANDSCAPE_1200/20261128062L.jpg"
+    },
+    {
+      "title": "PM Modi attends DGPs conference in Tirupati",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-05T05:23:14.000Z",
+      "summary": "PM Modi attends the 61st All India DGPs/IGPs conference in Tirupati, focusing on Atmanirbhar Bharat, security, and justice.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/6imhh2/article71780051.ece/alternates/LANDSCAPE_1200/20261204437L.jpg"
+    },
+    {
+      "title": "‘Shah-mandering’ will dominate delimitation, says Jairam Ramesh",
+      "url": "https://www.thehindu.com/news/national/shah-mandering-will-dominate-delimitation-says-jairam-ramesh/article71778135.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-04T17:05:31.000Z",
+      "summary": "Congress slams delimitation as Shah-mandering, warns it jeopardizes democracy and political neutrality ahead of 2029 elections.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/uuogi2/article71778558.ece/alternates/LANDSCAPE_1200/10_RVM_1918.jpg"
+    },
+    {
+      "title": "Restraining order on ‘Maatrubhumi’ song challenged in Supreme Court",
+      "url": "https://www.thehindu.com/news/national/restraining-order-on-maatrubhumi-song-challenged-in-supreme-court/article71780374.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-05T09:37:06.000Z",
+      "summary": "Maatrubhumi movie: SC hears plea challenging High Court order restraining exhibition of song 'Madirapan' from Salman Khan film on all platforms.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/opo4a/article71780406.ece/alternates/LANDSCAPE_1200/Salman%20Khan%20in%20Maatrubhumi"
+    },
+    {
+      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 08:52:09 GMT",
+      "summary": "Reuters: UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "US Army prepares to execute Fort Hood shooter Nidal Hasan",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 07:01:13 GMT",
+      "summary": "Reuters: US Army prepares to execute Fort Hood shooter Nidal Hasan.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Trump appoints Michael Waltz as White House press secretary",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 05:20:48 GMT",
+      "summary": "Reuters: Trump appoints Michael Waltz as White House press secretary.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 06:07:22 GMT",
+      "summary": "Reuters: Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "TSMC says it has not increased investment in Arizona factory",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 05 Dec 2026 06:35:13 GMT",
+      "summary": "Reuters: TSMC says it has not increased investment in Arizona factory.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 0,
+      "previousClose": 0,
+      "change": 0,
+      "percentChange": 0,
+      "direction": "up",
+      "sessionDate": "2026-12-05"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "publishedAt": "2026-12-05T06:44:19.000Z",
+      "summary": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+      "thumbnailUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "publishedAt": "2026-12-05T00:32:42.000Z",
+      "summary": "Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a &ldquo; new way to work with AI &rdquo; that &ldquo; should change the way you work &rdquo;, but I saw little reason to orchestrate my work through a lossy, AI middleman. Overall, I thought of my dot as little more than a gimmick; I asked it to monitor the internet for new updates to some problems I am interested in and mostly forgot about it.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "publishedAt": "2026-12-05T04:52:49.000Z",
+      "summary": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
+      "thumbnailUrl": "https://bspicesim.com/assets/img/og-home.png"
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "publishedAt": "2026-12-05T04:34:53.000Z",
+      "summary": "nordlenord.github.io: What broke when I enabled PQC for Git and SSH.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "publishedAt": "2026-12-05T06:29:36.000Z",
+      "summary": "blog.cr.yp.to: NSA, NIST, and post-quantum cryptography."
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "publishedAt": "2026-12-04T16:00:11.000Z",
+      "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5. https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ &#8617; https://words.filippo.io/nsa-advisory/ &#8617; https://blog.google/security/keeping-https-connections-safe-in-chrome/ &#8617; https://cirg.org/statements/1/ &#8617; https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 &#8617;",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "publishedAt": "2026-12-05T01:02:50.000Z",
+      "summary": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
+      "thumbnailUrl": "https://andonlabs.com/mmm_bench_og.webp"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "publishedAt": "2026-12-05T01:56:13.000Z",
+      "summary": "Contribute to openai/math development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/85b2e6a53925288e63b6d240a02cd8d083d14c38103af488f4edd31bcf6ea473/openai/math"
+    },
+    {
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "publishedAt": "2026-12-04T22:28:51.000Z",
+      "summary": "Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: &#34;long-lived&#34;) t...",
+      "thumbnailUrl": "https://github.com/sethmlarson.png"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "url": "https://cleanyour.tv",
+      "publishedAt": "2026-12-04T15:44:29.000Z",
+      "summary": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible.",
+      "thumbnailUrl": "https://cleanyour.tv/docs/og.png"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Backup Atlas",
+      "tagline": "Menu-bar companion for Apple's Time Machine",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-05T02:02:43-08:00"
+    },
+    {
+      "name": "Toat",
+      "tagline": "AI assistant with its own phone, so you can put yours down",
+      "url": "https://www.producthunt.com/products/toat",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-05T02:12:04-08:00"
+    },
+    {
+      "name": "Naksa",
+      "tagline": "Free self-hostable PDF signing, whiteboard & diagram studio",
+      "url": "https://www.producthunt.com/products/naksa",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-05T01:48:23-08:00"
+    },
+    {
+      "name": "Excalideo",
+      "tagline": "The video editor for humans and AI agents",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-05T02:10:43-08:00"
+    },
+    {
+      "name": "posy",
+      "tagline": "Say how you feel, and posy grows the flowers that say it",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-05T01:57:06-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: AI is connecting names and faces across a patchwork of Holocaust records (After an AI agent helped him discover his father had a half-sister who died in a ghetto, a Jerusalem teacher broadened his search for buried history); U.S. military jet goes down near Iran; pilot is safely rescued (The aircraft went down as the U.S. military remains locked in a low-grade conflict with Iran that includes strikes on each side); and Canadian man flies plane over Cuba, drops pamphlets, crash-lands in Florida (Steve Mylrea had said he wanted to “liberate Cuba.” He brought his dog, Mexicali).",
+        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Google Play Integrity locks out alternative operating systems (In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully...); My OpenAI Dot made a discovery without me asking (Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent. Dots were hyped as a...); and BetterSPICE is a free, open-source SPICE circuit simulator (Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match...).",
+        "Product Hunt features Backup Atlas (Menu-bar companion for Apple's Time Machine), Toat (AI assistant with its own phone, so you can put yours down), and Naksa (Free self-hostable PDF signing, whiteboard & diagram studio)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-05T10:17:35.545Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-05",
+    "warnings": []
+  }
+}
