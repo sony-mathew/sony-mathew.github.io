@@ -3,6 +3,17 @@ const defaultImageUrl = `${DEFAULT_CONFIG.baseUrl}${DEFAULT_CONFIG.siteImageUrl}
 
 export const projectsList = [
   {
+    id: 'workout-planner',
+    href: '/tools/workout-planner.html',
+    date: '2026-12-07',
+    title: 'Workout Planner',
+    description: 'Follow full-body workouts and an eight-minute mobility routine with animated exercise demos and a guided timer.',
+    author: 'Sony Mathew',
+    tags: ['fitness', 'workout', 'mobility', 'timer'],
+    readingTime: 2,
+    imageUrl: defaultImageUrl
+  },
+  {
     id: 'simple-replace',
     date: '2026-07-29',
     title: 'Simple Replace',

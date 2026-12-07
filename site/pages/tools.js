@@ -39,8 +39,10 @@ export default function ToolsPage() {
         <BrowserPrivacyNote />
 
         <ul className={styles.toolGrid}>
-          {projectsList.map(({ id, date, description, title }) => {
+          {projectsList.map(({ id, href, date, description, title }) => {
             const presentation = getToolPresentation(id, { description, title });
+
+            const CardLink = href ? "a" : Link;
 
             return (
               <li
@@ -48,7 +50,7 @@ export default function ToolsPage() {
                 data-accent={presentation.accent}
                 key={id}
               >
-                <Link className={styles.toolCard} href={`/tools/${id}`}>
+                <CardLink className={styles.toolCard} href={href ?? `/tools/${id}`}>
                   <div className={styles.cardTop}>
                     <span className={styles.icon}>
                       <ToolIcon id={id} />
@@ -70,7 +72,7 @@ export default function ToolsPage() {
                       <DateComponent dateString={date} />
                     </span>
                   </div>
-                </Link>
+                </CardLink>
               </li>
             );
           })}

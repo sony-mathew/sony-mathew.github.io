@@ -12,6 +12,15 @@ test("generates tool URLs under the tools route", () => {
   assert.doesNotMatch(sitemap, /\/projects\/simple-replace/);
 });
 
+test("uses the full path for a standalone HTML tool", () => {
+  const sitemap = generateSitemap(
+    [{ id: "example-post", date: "2026-07-29" }],
+    [{ id: "workout-planner", href: "/tools/workout-planner.html", date: "2026-12-07" }]
+  );
+
+  assert.match(sitemap, /<loc>https:\/\/sony-mathew\.com\/tools\/workout-planner\.html<\/loc>/);
+});
+
 test("includes the About page", () => {
   const sitemap = generateSitemap([
     { id: "example-post", date: "2026-07-29" },
