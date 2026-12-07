@@ -276,92 +276,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
     }
   ],
-  "markets": [
-    {
-      "id": "sp-500",
-      "label": "S&P 500",
-      "region": "US",
-      "symbol": "^GSPC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "nasdaq-composite",
-      "label": "NASDAQ Composite",
-      "region": "US",
-      "symbol": "^IXIC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "euronext-100",
-      "label": "Euronext 100 Index",
-      "region": "Europe",
-      "symbol": "^N100",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "moex",
-      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
-      "region": "Europe",
-      "symbol": "MOEX.ME",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "hang-seng",
-      "label": "HANG SENG INDEX",
-      "region": "Asia",
-      "symbol": "^HSI",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "nikkei-225",
-      "label": "Nikkei 225",
-      "region": "Asia",
-      "symbol": "^N225",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    },
-    {
-      "id": "sensex",
-      "label": "S&P BSE SENSEX",
-      "region": "India",
-      "symbol": "^BSESN",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-19"
-    }
-  ],
+  "markets": [],
   "hackerNews": [
     {
       "title": "Ruby2ßhell: Pre-authentication RCE on stock Rails",
@@ -476,8 +391,7 @@
       "title": "News and markets",
       "sentences": [
         "Global headlines: Hegseth makes surprise appearance in Venezuela, renews military partnership (The visit comes less than a year after the U.S. capture of President Nicolás Maduro, whom the Trump administration accuses of running a criminal network with deep military ties); Putin touts Russia’s economy at APEC as Ukraine sends it toward a fuel crisis (A ramp-up in Ukrainian strikes on oil refineries has knocked out about half of Russia’s refining output, analysts say, and is darkening an already bleak economic outlook); and Six weeks after Trump’s Russian diesel deal, no tankers have reached the U.S. (Two ships changed course, and another has halted hundreds of miles from the coast. Analysts say potential buyers probably are worried about the implications of accepting a Russian import).",
-        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
-        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+        "Market data was unavailable for the selected benchmark indexes."
       ]
     },
     {
@@ -499,7 +413,9 @@
       "The Hindu",
       "Reuters"
     ],
-    "marketSessionLabel": "Latest market sessions as of 2026-11-19",
-    "warnings": []
+    "marketSessionLabel": "No market data available",
+    "warnings": [
+      "Market Snapshot: the original quote values could not be verified."
+    ]
   }
 }

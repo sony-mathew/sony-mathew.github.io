@@ -281,92 +281,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
     }
   ],
-  "markets": [
-    {
-      "id": "sp-500",
-      "label": "S&P 500",
-      "region": "US",
-      "symbol": "^GSPC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "nasdaq-composite",
-      "label": "NASDAQ Composite",
-      "region": "US",
-      "symbol": "^IXIC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "euronext-100",
-      "label": "Euronext 100 Index",
-      "region": "Europe",
-      "symbol": "^N100",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "moex",
-      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
-      "region": "Europe",
-      "symbol": "MOEX.ME",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "hang-seng",
-      "label": "HANG SENG INDEX",
-      "region": "Asia",
-      "symbol": "^HSI",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "nikkei-225",
-      "label": "Nikkei 225",
-      "region": "Asia",
-      "symbol": "^N225",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    },
-    {
-      "id": "sensex",
-      "label": "S&P BSE SENSEX",
-      "region": "India",
-      "symbol": "^BSESN",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-08"
-    }
-  ],
+  "markets": [],
   "hackerNews": [
     {
       "title": "Goodbye Claude, Hello Pi",
@@ -478,8 +393,7 @@
       "title": "News and markets",
       "sentences": [
         "Global headlines: Ex-military chief Gadi Eisenkot, opponent of Netanyahu, tapped to form government (The former military chief has 28 days to build a coalition, with a possible extension of up to 14 more. If he fails, Prime Minister Benjamin Netanyahu is likely to get his chance); New Zealand’s election results are too close to call (Both Christopher Luxon of the National Party and Chris Hipkins of the opposition Labour Party admitted it was not yet clear who New Zealand's next leader would be); and Despite midterm rebuke of Trump, allies see U.S. turning further away (U.S. allies are not celebrating Trump's midterm defeat, viewing the election results instead as another worrisome sign of a fickle electorate and unreliable partner).",
-        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
-        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+        "Market data was unavailable for the selected benchmark indexes."
       ]
     },
     {
@@ -501,7 +415,9 @@
       "The Hindu",
       "Reuters"
     ],
-    "marketSessionLabel": "Latest market sessions as of 2026-11-08",
-    "warnings": []
+    "marketSessionLabel": "No market data available",
+    "warnings": [
+      "Market Snapshot: the original quote values could not be verified."
+    ]
   }
 }

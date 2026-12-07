@@ -276,92 +276,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
     }
   ],
-  "markets": [
-    {
-      "id": "sp-500",
-      "label": "S&P 500",
-      "region": "US",
-      "symbol": "^GSPC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "nasdaq-composite",
-      "label": "NASDAQ Composite",
-      "region": "US",
-      "symbol": "^IXIC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "euronext-100",
-      "label": "Euronext 100 Index",
-      "region": "Europe",
-      "symbol": "^N100",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "moex",
-      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
-      "region": "Europe",
-      "symbol": "MOEX.ME",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "hang-seng",
-      "label": "HANG SENG INDEX",
-      "region": "Asia",
-      "symbol": "^HSI",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "nikkei-225",
-      "label": "Nikkei 225",
-      "region": "Asia",
-      "symbol": "^N225",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    },
-    {
-      "id": "sensex",
-      "label": "S&P BSE SENSEX",
-      "region": "India",
-      "symbol": "^BSESN",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-23"
-    }
-  ],
+  "markets": [],
   "hackerNews": [
     {
       "title": "XNU Linux: Full OS X GUI Userspace on Linux",
@@ -475,8 +390,7 @@
       "title": "News and markets",
       "sentences": [
         "Global headlines: Iranian president turns out office lights to urge citizens to save energy (Iran has some of the world's largest oil and natural gas reserves but is facing an energy crisis because of U.S. economic sanctions and a naval blockade); COP31 negotiations break down as countries fail to agree on climate deal (A fight over whether to mention fossil fuels caused the talks, which had become the longest in summit history, to fall apart. It was the first such collapse in over a decade); and Mark Carney brings Trump impersonator onstage to joke about U.S.-Canada ties (The Trump impersonator appeared at an annual press dinner where the Canadian prime minister typically delivers a roast).",
-        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
-        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+        "Market data was unavailable for the selected benchmark indexes."
       ]
     },
     {
@@ -498,7 +412,9 @@
       "The Hindu",
       "Reuters"
     ],
-    "marketSessionLabel": "Latest market sessions as of 2026-11-23",
-    "warnings": []
+    "marketSessionLabel": "No market data available",
+    "warnings": [
+      "Market Snapshot: the original quote values could not be verified."
+    ]
   }
 }

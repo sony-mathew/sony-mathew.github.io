@@ -276,92 +276,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
     }
   ],
-  "markets": [
-    {
-      "id": "sp-500",
-      "label": "S&P 500",
-      "region": "US",
-      "symbol": "^GSPC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "nasdaq-composite",
-      "label": "NASDAQ Composite",
-      "region": "US",
-      "symbol": "^IXIC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "euronext-100",
-      "label": "Euronext 100 Index",
-      "region": "Europe",
-      "symbol": "^N100",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "moex",
-      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
-      "region": "Europe",
-      "symbol": "MOEX.ME",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "hang-seng",
-      "label": "HANG SENG INDEX",
-      "region": "Asia",
-      "symbol": "^HSI",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "nikkei-225",
-      "label": "Nikkei 225",
-      "region": "Asia",
-      "symbol": "^N225",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    },
-    {
-      "id": "sensex",
-      "label": "S&P BSE SENSEX",
-      "region": "India",
-      "symbol": "^BSESN",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-10"
-    }
-  ],
+  "markets": [],
   "hackerNews": [
     {
       "title": "Amazon saves millions by replacing Sonnet 4.6 with Strands Decider",
@@ -476,8 +391,7 @@
       "title": "News and markets",
       "sentences": [
         "Global headlines: Trump says he’s keeping ‘status quo’ with Iran, with no need for new strikes (In an impromptu news conference, the president insisted negotiations are making progress); Trump says Nvidia CEO denied knowing woman he had affair with was a Chinese spy (The president said he spoke to Huang on Monday, after the chief executive admitted to an affair with one of his AI chipmaker’s customers); and U.S. gives Russia an early win before Ukraine peace talks begin in Abu Dhabi (American negotiators’ call for a broader agreement on European security echoes Kremlin talking points, European officials and experts worry).",
-        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
-        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+        "Market data was unavailable for the selected benchmark indexes."
       ]
     },
     {
@@ -499,7 +413,9 @@
       "The Hindu",
       "Reuters"
     ],
-    "marketSessionLabel": "Latest market sessions as of 2026-11-10",
-    "warnings": []
+    "marketSessionLabel": "No market data available",
+    "warnings": [
+      "Market Snapshot: the original quote values could not be verified."
+    ]
   }
 }
