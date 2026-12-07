@@ -1,8 +1,8 @@
 import DEFAULT_CONFIG from '../config/default_config.js';
 
-const generateSitemapItem = (item, base = 'blog') => `
+const generateSitemapItem = (item, pathname = `/blog/${item.id}`) => `
   <url>
-    <loc>${DEFAULT_CONFIG.baseUrl}/${base}/${item.id}</loc>
+    <loc>${DEFAULT_CONFIG.baseUrl}${pathname}</loc>
     <lastmod>${new Date(item.date).toISOString().slice(0,10)}</lastmod>
     <changefreq>never</changefreq>
   </url>
@@ -28,7 +28,7 @@ const generateSitemap = (posts, projects = []) => `
       <changefreq>weekly</changefreq>
     </url>
     ${posts.map((item) => generateSitemapItem(item)).join('')}
-    ${projects.map((item) => generateSitemapItem(item, 'tools')).join('')}
+    ${projects.map((item) => generateSitemapItem(item, item.href ?? `/tools/${item.id}`)).join('')}
   </urlset>
 `;
 

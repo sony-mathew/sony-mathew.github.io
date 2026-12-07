@@ -1,4 +1,8 @@
 export const TOOL_PRESENTATIONS = {
+  "workout-planner": {
+    accent: "green",
+    category: "Fitness"
+  },
   "simple-replace": {
     accent: "coral",
     category: "Text utility",
@@ -104,6 +108,7 @@ export function ToolIcon({ id }) {
           <path d="M7 10h.01M10 10h.01M13 10h.01M16 10h.01M7 13h.01M10 13h.01M13 13h.01M16 13h.01M8 16h8" />
         </svg>
       );
+    case "workout-planner":
     case "simple-pomodoro-timer":
       return (
         <svg {...commonProps}>
