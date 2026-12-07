@@ -5,9 +5,17 @@
       <link>https://sony-mathew.com/blog</link>
       <description>Sony Mathew's personal blog and portfolio. He writes about technology, travel and philosophy.</description>
       <language>en</language>
-      <lastBuildDate>Sun, 15 Nov 2026 00:00:00 GMT</lastBuildDate>
+      <lastBuildDate>Mon, 07 Dec 2026 00:00:00 GMT</lastBuildDate>
       <atom:link href="https://sony-mathew.com/rss.xml" rel="self" type="application/rss+xml"/>
       
+  <item>
+    <guid>https://sony-mathew.com/blog/post-quantum-cryptography</guid>
+    <title>What Changes When We Move to Post-Quantum Cryptography?</title>
+    <link>https://sony-mathew.com/blog/post-quantum-cryptography</link>
+    <description>What quantum computers change about RSA and elliptic curves, how post-quantum algorithms work, and where the new standards fit in an ordinary HTTPS connection.</description>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+
   <item>
     <guid>https://sony-mathew.com/blog/investing-in-us-stocks-from-india-choosing-a-broker</guid>
     <title>Investing in US stocks from India: my notes on choosing a broker</title>
