@@ -14,10 +14,16 @@
     </url>
     <url>
       <loc>https://sony-mathew.com/blog</loc>
-      <lastmod>2026-11-15</lastmod>
+      <lastmod>2026-12-07</lastmod>
       <changefreq>weekly</changefreq>
     </url>
     
+  <url>
+    <loc>https://sony-mathew.com/blog/post-quantum-cryptography</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>never</changefreq>
+  </url>
+
   <url>
     <loc>https://sony-mathew.com/blog/investing-in-us-stocks-from-india-choosing-a-broker</loc>
     <lastmod>2026-11-15</lastmod>
