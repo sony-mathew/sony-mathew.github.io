@@ -783,7 +783,11 @@ function parseNumericText(value) {
   const normalized = normalizeWhitespace(stripHtml(value))
     .replace(/[,%()]/g, "")
     .replace(/[−–]/g, "-")
-    .replace(/,/g, "");
+    .trim();
+  if (!normalized) {
+    return null;
+  }
+
   const numericValue = Number(normalized);
   return Number.isFinite(numericValue) ? numericValue : null;
 }
@@ -1613,7 +1617,7 @@ export function parseProductHuntFeed(xmlText) {
 }
 
 function buildMarketSnapshot({ marketIndex, value, change, percentChange }) {
-  if (!Number.isFinite(value)) {
+  if (!Number.isFinite(value) || value <= 0) {
     throw new Error(`Missing current price for ${marketIndex.label}`);
   }
 
@@ -1627,7 +1631,7 @@ function buildMarketSnapshot({ marketIndex, value, change, percentChange }) {
 
   const previousClose = value - change;
 
-  if (!Number.isFinite(previousClose)) {
+  if (!Number.isFinite(previousClose) || previousClose <= 0) {
     throw new Error(`Missing previous close for ${marketIndex.label}`);
   }
 
@@ -1640,64 +1644,81 @@ function buildMarketSnapshot({ marketIndex, value, change, percentChange }) {
     previousClose,
     change,
     percentChange,
-    direction: change >= 0 ? "up" : "down",
+    direction: change === 0 ? "flat" : change > 0 ? "up" : "down",
   };
 }
 
-function extractYahooWorldIndicesBlock(html, marketIndex) {
+function extractYahooWorldIndicesBlock(html, rows, marketIndex) {
   const quoteHref = `href="/quote/${encodeURIComponent(marketIndex.symbol)}/`;
-  const quoteIndex = html.indexOf(quoteHref);
+  const row = rows.find((candidate) => candidate.includes(quoteHref));
+  if (row) {
+    return row;
+  }
 
+  const quoteIndex = html.indexOf(quoteHref);
   if (quoteIndex === -1) {
     throw new Error(`Missing ${marketIndex.symbol} on Yahoo world indices page`);
   }
 
-  const rowStart = html.lastIndexOf("<tr", quoteIndex);
-  const rowEnd = html.indexOf("</tr>", quoteIndex);
-
-  if (rowStart !== -1 && rowEnd !== -1 && rowEnd > rowStart) {
-    return html.slice(rowStart, rowEnd + "</tr>".length);
-  }
-
   const cardStart = html.lastIndexOf('class="ticker-item', quoteIndex);
-  const cardEnd = html.indexOf('class="ticker-divider', quoteIndex);
-
-  if (cardStart !== -1 && cardEnd !== -1 && cardEnd > cardStart) {
-    return html.slice(cardStart, cardEnd);
+  if (cardStart === -1) {
+    throw new Error(`Missing quote row or ticker card for ${marketIndex.symbol}`);
   }
 
-  return html.slice(Math.max(0, quoteIndex - 600), Math.min(html.length, quoteIndex + 5000));
+  const nextBlock = html.slice(quoteIndex).search(/class="ticker-(?:item|divider)|<table\b/i);
+  const cardEnd = nextBlock === -1 ? html.length : quoteIndex + nextBlock;
+  return html.slice(cardStart, cardEnd);
+}
+
+function parseYahooMarketField(block, fieldNames, cellNames, testId) {
+  const fieldPattern = new RegExp(
+    `<fin-streamer\\b(?=[^>]*\\bdata-field="(?:${fieldNames})")[^>]*\\bdata-value="([^"]+)"`,
+    "i"
+  );
+  const rawValue = parseNumericText(block.match(fieldPattern)?.[1]);
+  if (rawValue !== null) {
+    return rawValue;
+  }
+
+  const cellPattern = new RegExp(
+    `<td\\b[^>]*\\bdata-testid-cell="(?:${cellNames})"[^>]*>([\\s\\S]*?)</td>`,
+    "i"
+  );
+  const textPattern = new RegExp(
+    `<span\\b[^>]*\\bdata-testid="${testId}"[^>]*>([\\s\\S]*?)</span>`,
+    "i"
+  );
+  const cell = block.match(cellPattern)?.[1];
+  return parseNumericText(cell?.match(textPattern)?.[1]);
 }
 
 function parseYahooWorldIndicesValue(block, marketIndex) {
-  const priceMatch =
-    block.match(/data-field="regularMarketPrice"[^>]+data-value="([^"]+)"/i)?.[1] ||
-    block.match(/data-testid-cell="intradayprice"[\s\S]*?<span[^>]+data-testid="change"[^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
-    null;
-  const changeMatch =
-    block.match(/data-field="regularMarketChange"[^>]+data-value="([^"]+)"/i)?.[1] ||
-    block.match(/data-testid-cell="intradaypricechange"[\s\S]*?<span[^>]+data-testid="colorChange"[^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
-    null;
-  const percentMatch =
-    block.match(/data-field="regularMarketChangePercent"[^>]+data-value="([^"]+)"/i)?.[1] ||
-    block.match(/data-testid-cell="percentchange"[\s\S]*?<span[^>]+data-testid="colorChange"[^>]*>([\s\S]*?)<\/span>/i)?.[1] ||
-    null;
-
   return buildMarketSnapshot({
     marketIndex,
-    value: parseNumericText(priceMatch),
-    change: parseNumericText(changeMatch),
-    percentChange: parseNumericText(percentMatch),
+    value: parseYahooMarketField(block, "fulldayPrice|regularMarketPrice", "full_day_price|intradayprice", "change"),
+    change: parseYahooMarketField(
+      block,
+      "fulldayChange|regularMarketChange",
+      "full_day_change|intradaypricechange",
+      "colorChange"
+    ),
+    percentChange: parseYahooMarketField(
+      block,
+      "fulldayChangePercent|regularMarketChangePercent",
+      "full_day_change_percent|percentchange",
+      "colorChange"
+    ),
   });
 }
 
 export function parseYahooWorldIndicesPage(html, editionDate, marketIndexes = MARKET_INDEXES) {
+  const rows = Array.from(html.matchAll(/<tr\b[^>]*>[\s\S]*?<\/tr>/gi), ([row]) => row);
   const items = [];
   const failures = [];
 
   for (const marketIndex of marketIndexes) {
     try {
-      const block = extractYahooWorldIndicesBlock(html, marketIndex);
+      const block = extractYahooWorldIndicesBlock(html, rows, marketIndex);
       const snapshot = parseYahooWorldIndicesValue(block, marketIndex);
       items.push({
         ...snapshot,
@@ -2243,7 +2264,7 @@ export function createEditionSummarySections(payload) {
   const upMarkets = marketItems.filter((item) => item.direction === "up").length;
   const downMarkets = marketItems.filter((item) => item.direction === "down").length;
   const biggestMarketMove = marketItems
-    .slice()
+    .filter((item) => item.direction !== "flat")
     .sort((first, second) => Math.abs(second.percentChange) - Math.abs(first.percentChange))[0];
   const newsSentences = [];
   const builderSentences = [];
@@ -2256,11 +2277,13 @@ export function createEditionSummarySections(payload) {
 
   if (marketItems.length > 0) {
     const balance =
-      upMarkets === downMarkets
-        ? "split evenly"
-        : upMarkets > downMarkets
-          ? `leaned higher, with ${upMarkets} of ${marketItems.length} tracked indexes up`
-          : `leaned lower, with ${downMarkets} of ${marketItems.length} tracked indexes down`;
+      upMarkets + downMarkets === 0
+        ? "were unchanged"
+        : upMarkets === downMarkets
+          ? "split evenly between gains and losses"
+          : upMarkets > downMarkets
+            ? `leaned higher, with ${upMarkets} of ${marketItems.length} tracked indexes up`
+            : `leaned lower, with ${downMarkets} of ${marketItems.length} tracked indexes down`;
     const moveLabel = getMarketMoveLabel(biggestMarketMove);
     newsSentences.push(
       ensureSentence(`Markets ${balance}${moveLabel ? `; ${moveLabel} was the largest move` : ""}`)

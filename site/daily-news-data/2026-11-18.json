@@ -276,92 +276,7 @@
       "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
     }
   ],
-  "markets": [
-    {
-      "id": "sp-500",
-      "label": "S&P 500",
-      "region": "US",
-      "symbol": "^GSPC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "nasdaq-composite",
-      "label": "NASDAQ Composite",
-      "region": "US",
-      "symbol": "^IXIC",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "euronext-100",
-      "label": "Euronext 100 Index",
-      "region": "Europe",
-      "symbol": "^N100",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "moex",
-      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
-      "region": "Europe",
-      "symbol": "MOEX.ME",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "hang-seng",
-      "label": "HANG SENG INDEX",
-      "region": "Asia",
-      "symbol": "^HSI",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "nikkei-225",
-      "label": "Nikkei 225",
-      "region": "Asia",
-      "symbol": "^N225",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    },
-    {
-      "id": "sensex",
-      "label": "S&P BSE SENSEX",
-      "region": "India",
-      "symbol": "^BSESN",
-      "value": 0,
-      "previousClose": 0,
-      "change": 0,
-      "percentChange": 0,
-      "direction": "up",
-      "sessionDate": "2026-11-18"
-    }
-  ],
+  "markets": [],
   "hackerNews": [
     {
       "title": "Java4Shell: RCE in OpenJDK when processing Base64",
@@ -473,8 +388,7 @@
       "title": "News and markets",
       "sentences": [
         "Global headlines: Ecuadorian fishermen sue U.S. over drone attack they say sank their boat (Crew members of La Negra Francisca Duarte II, which was attacked in March, filed the suit in federal court in the western district of Pennsylvania); In Manila, Trump praises Marcos family, 40 years after dictator was deposed (“I knew your parents very well. And they were great,” Trump told Philippine President Ferdinand “Bongbong” Marcos Jr., whose father ruled as an autocrat until 1986); and Philippines government faces criticism over slum cleanup before Trump visit (Critics of President Ferdinand Marcos Jr. say efforts to present a polished face to dignitaries in Manila echoed practices under his father’s authoritarian rule).",
-        "Markets leaned higher, with 7 of 7 tracked indexes up; S&P 500 up 0.00% was the largest move.",
-        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+        "Market data was unavailable for the selected benchmark indexes."
       ]
     },
     {
@@ -496,7 +410,9 @@
       "The Hindu",
       "Reuters"
     ],
-    "marketSessionLabel": "Latest market sessions as of 2026-11-18",
-    "warnings": []
+    "marketSessionLabel": "No market data available",
+    "warnings": [
+      "Market Snapshot: the original quote values could not be verified."
+    ]
   }
 }
