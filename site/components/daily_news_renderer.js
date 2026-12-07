@@ -278,6 +278,24 @@ function sortHeadlineItems(items = []) {
   });
 }
 
+const MARKET_DIRECTIONS = {
+  up: {
+    label: "Up",
+    change: "text-emerald-600 dark:text-emerald-300",
+    badge: "bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-400/10 dark:text-emerald-200 dark:ring-emerald-300/25",
+  },
+  down: {
+    label: "Down",
+    change: "text-rose-600 dark:text-rose-300",
+    badge: "bg-rose-50 text-rose-700 ring-rose-200 dark:bg-rose-400/10 dark:text-rose-200 dark:ring-rose-300/25",
+  },
+  flat: {
+    label: "Unchanged",
+    change: "text-slate-600 dark:text-slate-300",
+    badge: "bg-slate-100 text-slate-700 ring-slate-200 dark:bg-slate-400/10 dark:text-slate-200 dark:ring-slate-300/25",
+  },
+};
+
 function MarketSection({ items = [] }) {
   return (
     <section data-daily-news-section="markets" className="daily-news-section space-y-6">
@@ -287,58 +305,58 @@ function MarketSection({ items = [] }) {
         subtitle="Latest completed sessions across the selected benchmark indexes."
       />
       <div className={LIST_PANEL_CLASS_NAME}>
-        <div className="overflow-x-auto">
-          <table className="daily-news-market-table min-w-[760px] border-separate border-spacing-0">
-            <thead className="bg-slate-100 text-left text-xs font-semibold uppercase text-slate-600 dark:bg-slate-950/70 dark:text-slate-300">
-              <tr>
-                <th className="px-4 py-3">Index</th>
-                <th className="w-24 whitespace-nowrap px-4 py-3">Region</th>
-                <th className="w-36 whitespace-nowrap px-4 py-3">Session Date</th>
-                <th className="w-28 whitespace-nowrap px-4 py-3 text-right">Value</th>
-                <th className="w-40 whitespace-nowrap px-4 py-3 text-right">Change</th>
-                <th className="w-24 whitespace-nowrap px-4 py-3 text-right">Direction</th>
-              </tr>
-            </thead>
-            <tbody className="bg-white dark:bg-transparent">
-              {items.map((item) => {
-                const isUp = item.direction === "up";
-                return (
-                  <tr
-                    key={item.id}
-                    className="border-t border-slate-100 transition-colors first:border-t-0 hover:bg-slate-50/80 dark:border-white/10 dark:hover:bg-white/[0.04]"
-                  >
-                    <td className="px-4 py-4 align-top">
-                      <div className="font-semibold text-slate-950 dark:text-slate-100">{item.label}</div>
-                    </td>
-                    <td className="whitespace-nowrap px-4 py-4 text-sm text-slate-500 dark:text-slate-400">{item.region}</td>
-                    <td className="whitespace-nowrap px-4 py-4 text-sm text-slate-500 dark:text-slate-400">{item.sessionDate}</td>
-                    <td className="whitespace-nowrap px-4 py-4 text-right text-sm font-medium tabular-nums text-slate-950 dark:text-slate-100">
-                      {Number(item.value).toFixed(2)}
-                    </td>
-                    <td
-                      className={`whitespace-nowrap px-4 py-4 text-right text-sm font-semibold tabular-nums ${
-                        isUp ? "text-emerald-600 dark:text-emerald-300" : "text-rose-600 dark:text-rose-300"
-                      }`}
+        {items.length === 0 ? (
+          <p className="px-4 py-4 text-sm text-slate-600 dark:text-slate-300">
+            Market data was unavailable for this edition.
+          </p>
+        ) : (
+          <div className="overflow-x-auto">
+            <table className="daily-news-market-table min-w-[760px] border-separate border-spacing-0">
+              <thead className="bg-slate-100 text-left text-xs font-semibold uppercase text-slate-600 dark:bg-slate-950/70 dark:text-slate-300">
+                <tr>
+                  <th className="px-4 py-3">Index</th>
+                  <th className="w-24 whitespace-nowrap px-4 py-3">Region</th>
+                  <th className="w-36 whitespace-nowrap px-4 py-3">Session Date</th>
+                  <th className="w-28 whitespace-nowrap px-4 py-3 text-right">Value</th>
+                  <th className="w-40 whitespace-nowrap px-4 py-3 text-right">Change</th>
+                  <th className="w-24 whitespace-nowrap px-4 py-3 text-right">Direction</th>
+                </tr>
+              </thead>
+              <tbody className="bg-white dark:bg-transparent">
+                {items.map((item) => {
+                  const direction = MARKET_DIRECTIONS[item.direction];
+                  return (
+                    <tr
+                      key={item.id}
+                      className="border-t border-slate-100 transition-colors first:border-t-0 hover:bg-slate-50/80 dark:border-white/10 dark:hover:bg-white/[0.04]"
                     >
-                      {`${Number(item.change).toFixed(2)} (${Number(item.percentChange).toFixed(2)}%)`}
-                    </td>
-                    <td className="whitespace-nowrap px-4 py-4 text-right">
-                      <span
-                        className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ring-1 ring-inset ${
-                          isUp
-                            ? "bg-emerald-50 text-emerald-700 ring-emerald-200 dark:bg-emerald-400/10 dark:text-emerald-200 dark:ring-emerald-300/25"
-                            : "bg-rose-50 text-rose-700 ring-rose-200 dark:bg-rose-400/10 dark:text-rose-200 dark:ring-rose-300/25"
-                        }`}
+                      <td className="px-4 py-4 align-top">
+                        <div className="font-semibold text-slate-950 dark:text-slate-100">{item.label}</div>
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-4 text-sm text-slate-500 dark:text-slate-400">{item.region}</td>
+                      <td className="whitespace-nowrap px-4 py-4 text-sm text-slate-500 dark:text-slate-400">{item.sessionDate}</td>
+                      <td className="whitespace-nowrap px-4 py-4 text-right text-sm font-medium tabular-nums text-slate-950 dark:text-slate-100">
+                        {Number(item.value).toFixed(2)}
+                      </td>
+                      <td
+                        className={`whitespace-nowrap px-4 py-4 text-right text-sm font-semibold tabular-nums ${direction.change}`}
                       >
-                        {isUp ? "Up" : "Down"}
-                      </span>
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+                        {`${Number(item.change).toFixed(2)} (${Number(item.percentChange).toFixed(2)}%)`}
+                      </td>
+                      <td className="whitespace-nowrap px-4 py-4 text-right">
+                        <span
+                          className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ring-1 ring-inset ${direction.badge}`}
+                        >
+                          {direction.label}
+                        </span>
+                      </td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+        )}
       </div>
     </section>
   );

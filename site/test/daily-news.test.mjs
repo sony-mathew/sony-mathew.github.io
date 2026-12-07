@@ -4,6 +4,7 @@ import fs from "fs/promises";
 import path from "path";
 import {
   createEditionMetadata,
+  createEditionSummarySections,
   generateEdition,
   parseAlJazeeraHtml,
   parseChinaDailyHtml,
@@ -17,6 +18,7 @@ import {
   parseTheHinduHtml,
   parseYahooWorldIndicesPage,
 } from "../scripts/generate-daily-news.mjs";
+import { MARKET_INDEXES } from "../scripts/daily-news-config.mjs";
 import { getCollectionEntryData } from "../lib/content.js";
 import {
   getDailyNewsData,
@@ -286,6 +288,33 @@ test("parses Yahoo world indices page and keeps the requested markets", async ()
     "Public Joint-Stock Company Moscow Exchange MICEX-RTS"
   );
   assert.equal(result.items.find((item) => item.symbol === "^N225")?.change.toFixed(2), "524.27");
+});
+
+test("parses Yahoo full-day quote fields and skips incomplete or zero-valued quotes", async () => {
+  const html = await loadFixture("yahoo-world-indices-full-day.html");
+  const symbols = ["^GSPC", "^HSI", "^N225", "^BSESN", "^N100"];
+  const indexes = MARKET_INDEXES.filter((item) => symbols.includes(item.symbol));
+  const { items, failures } = parseYahooWorldIndicesPage(html, "2026-12-07", indexes);
+
+  assert.deepEqual(items.map(({ symbol, value, change, percentChange, direction }) => ({
+    symbol, value, change, percentChange, direction,
+  })), [
+    { symbol: "^GSPC", value: 7297.07, change: -108.91016, percentChange: -1.4705704, direction: "down" },
+    { symbol: "^HSI", value: 22382.91, change: 110.39, percentChange: 0.5, direction: "up" },
+    { symbol: "^N225", value: 59623.36, change: 0, percentChange: 0, direction: "flat" },
+  ]);
+  assert.equal(failures.length, 2);
+  assert.ok(failures.some((failure) => /Euronext.*Missing current price/.test(failure)));
+  assert.ok(failures.some((failure) => /SENSEX.*Missing change/.test(failure)));
+});
+
+test("reports an unchanged market without counting a gain or loss", () => {
+  const [summary] = createEditionSummarySections({
+    markets: [{ label: "Nikkei 225", direction: "flat", percentChange: 0 }],
+  });
+
+  assert.ok(summary.sentences.includes("Markets were unchanged."));
+  assert.ok(summary.sentences.every((sentence) => !sentence.includes("largest move")));
 });
 
 test("uses the default OpenRouter model when a key is configured", async () => {
