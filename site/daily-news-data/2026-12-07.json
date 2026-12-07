@@ -1,0 +1,508 @@
+{
+  "headlines": [
+    {
+      "title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 06 Dec 2026 23:32:14 +0000",
+      "summary": "The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Birth of rare polar bear triplets celebrated at Danish wildlife park",
+      "url": "https://www.washingtonpost.com/world/2026/12/05/birth-rare-polar-bear-triplets-celebrated-danish-wildlife-park/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 06 Dec 2026 22:00:00 +0000",
+      "summary": "The park’s chief zoologist described the births as a boost for European breeding efforts.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Iran ends legal limbo for women who use motorcycles",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/iran-ends-legal-limbo-women-who-use-motorcycles/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 06 Dec 2026 20:45:00 +0000",
+      "summary": "A law taking effect this month will open motorcycle license applications to women, who as riders have drawn unwanted scrutiny from law enforcement.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Israel says it killed senior Hamas leader in Gaza strike",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/israel-says-it-killed-senior-hamas-leader-gaza-strike/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 06 Dec 2026 17:59:24 +0000",
+      "summary": "Nafez Sbaih is the fifth head of Hamas’s military wing to be killed since the war began, according to Israeli leaders.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Witkoff and Kushner tout ‘progress’ on Ukraine. Critics say they’re out of their depth.",
+      "url": "https://www.washingtonpost.com/world/2026/12/06/witkoff-kushner-tout-progress-ukraine-critics-say-theyre-out-their-depth/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 06 Dec 2026 11:00:00 +0000",
+      "summary": "European, Ukrainian and U.S. officials have expressed growing alarm about the envoys’ flattery of Russian leaders and parroting of Kremlin talking points.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Iran says US must ‘find a way out of quagmire it has created’",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-07",
+      "summary": "Iranian official says 'damage, consequences of this aggression are not limited to Iran'.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26210557051361-1796235683.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Thailand PM Anutin Charnvirakul faces no-confidence debate in parliament",
+      "url": "https://www.aljazeera.com/news/2026/12/7/thailand-pm-anutin-charnvirakul-faces-no-confidence-debate-in-parliament",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-07",
+      "summary": "Thai parliament begins no-confidence debate against the government of Prime Minister Anutin Charnvirakul.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1668deed4af-1796630750.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-07",
+      "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b166d798d24-1796631929.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Nepal flood survivors wait for aid as winter sets in",
+      "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-07",
+      "summary": "Nearly 33,000 people were affected and about 7,500 homes were damaged or destroyed in August's devastating flood.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6abf22069774-1790910982.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Nipah virus alert issued in southern India amid new infections",
+      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-07",
+      "summary": "Telangana authorities issue warning as new cases emerge linked to contaminated palm toddy consumption.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-07-20T000000Z_273274256_RC26Z8AKMZNL_RTRMADP_3_INDIA-VIRUS-1796624300.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "A public radio station had to say 'Gulf of America.' Its leader quit",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Mon, 07 Dec 2026 05:01:00 -0500",
+      "summary": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2Fdc%2F96871d5d4c5998f2873b1bb8f469%2Fnpr-will-dahlberg-11.jpg"
+    },
+    {
+      "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4864x3331+0+0/resize/4864x3331!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2Fc6%2Fd289e9054691b45db156252cba84%2Fgettyimages-2231020959.jpg"
+    },
+    {
+      "title": "Inside the playbook of aggressive skincare stores, according to former employees",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6062170/skincare-investigation-mazal-employees",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "summary": "From exploiting customers' insecurities to targeting older shoppers, the tactics are designed to maximize sales. Workers can earn thousands of dollars a week.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3375+0+0/resize/6000x3375!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F06%2F14%2F4fb4230a421d83662c504b716201%2Fmazal1.jpeg"
+    },
+    {
+      "title": "Holidays have you feeling bloated? Read this before reaching for supplements",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Mon, 07 Dec 2026 05:00:00 -0500",
+      "summary": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2120x1414+0+0/resize/2120x1414!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F04%2F8f%2F61a4b5884475a25eddc09349fdaa%2Fgettyimages-2265743516.jpg"
+    },
+    {
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/07/nx-s1-6063436/morning-news-brief",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Mon, 07 Dec 2026 04:45:54 -0500",
+      "summary": "Gadi Eisenkot is set to become Israel's next prime minister, potential for a government shutdown looms as lawmakers negotiate, Nvidia CEO to face House Intelligence Committee.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Fatal NYC subway attack sparks calls for justice",
+      "url": "https://www.chinadaily.com.cn/a/202612/07/WS6b1615fee4b03ebf851a0aca.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-07",
+      "summary": "The death of a Chinese chef following a Brooklyn subway attack has sparked grief and anger across the Chinese American community, renewed calls for justice and public safety, and raised questions about how New York handles repeat juvenile offenders.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/07/6b165bb4e4b03ebf74651710.jpeg"
+    },
+    {
+      "title": "US chips bill draws backlash",
+      "url": "https://www.chinadaily.com.cn/a/202612/07/WS6b1610b5e4b03ebf851a0a5f.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-07",
+      "summary": "A US congressional push to tighten semiconductor export controls is drawing opposition from Europe. Experts said the proposed MATCH Act represents another US attempt to extend extraterritorial overreach, jeopardizing European businesses and global tech governance.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/07/6b1610b5e4b03ebf74650e8b.jpeg"
+    },
+    {
+      "title": "Chinese chef's death in NY sparks protest",
+      "url": "https://www.chinadaily.com.cn/a/202612/07/WS6b160f9de4b03ebf851a0a52.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-07",
+      "summary": "NEW YORK — New York politicians, community leaders and others marched across the Brooklyn Bridge on Saturday to call for justice for Liang Jiecai, a restaurant chef who died after being severely beaten in a subway train on his way home from work.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/07/6b160f9de4b03ebf74650e54.jpeg"
+    },
+    {
+      "title": "UCL head calls for cooperation over division",
+      "url": "https://www.chinadaily.com.cn/a/202612/07/WS6b1607fbe4b03ebf851a09e0.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-07",
+      "summary": "More than 30,000 Chinese alumni, some 15,000 current Chinese students, at least 10,000 co-authored papers, and around 30 formal links with Chinese universities — the numbers offer a glimpse of the breadth and depth of University College London's, or UCL's, connections with China.",
+      "thumbnailUrl": "https://www.chinadaily.com.cn/image_e/2020/logo21.jpg"
+    },
+    {
+      "title": "UAE withdraws from Quad on Sudan crisis",
+      "url": "https://www.chinadaily.com.cn/a/202612/04/WS6b121c2be4b03ebf851a0443.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-04",
+      "summary": "ABU DHABI — The United Arab Emirates announced on Wednesday its decision to withdraw from the Quad, a US-led peace group, on Sudan with immediate effect, citing disputes over the priorities for resolving the conflict in the northeastern African country.",
+      "thumbnailUrl": "http://img2.chinadaily.com.cn/images/202612/04/6b121c2be4b03ebf7464ef19.jpeg"
+    },
+    {
+      "title": "Odisha hooch tragedy: Toll mounts to 42, bandh underway in Balasore",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-hooch-tragedy-toll-updates-bandh-underway-in-balasore-december-7-2026/article71785984.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-07T06:30:51.000Z",
+      "summary": "Odisha hooch tragedy toll rises to 42 as Balasore bandh disrupts life; protests demand minister's resignation and ₹25 lakh compensation.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/yqrm31/article71785999.ece/alternates/LANDSCAPE_1200/20261204189L.jpg"
+    },
+    {
+      "title": "Supreme Court sets aside Madras HC order to summon court witnesses in Dayanidhi Maran’s illegal telephone exchange case",
+      "url": "https://www.thehindu.com/news/national/supreme-court-sets-aside-madras-hc-order-to-summon-court-witnesses-in-dayanidhi-marans-illegal-telephone-exchange-case/article71785989.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-07T06:31:34.000Z",
+      "summary": "SC stays Madras HC order; Dayanidhi Maran case—CBI opposition on witnesses; defence may use officials as defence witnesses.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/515vjs/article71786010.ece/alternates/LANDSCAPE_1200/DHYANITHI%20MARAN3.JPG"
+    },
+    {
+      "title": "Ladakh LG congratulates newly elected representatives, calls for united push for development",
+      "url": "https://www.thehindu.com/news/national/ladakh/ladakh-lg-congratulates-newly-elected-representatives-calls-for-united-push-for-development/article71785960.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-07T06:11:12.000Z",
+      "summary": "Ladakh LG urges newfound representatives to unite for local aspirations, sustainable development, and greater progress across Hill Councils, Panchayats, and Municipalities.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/izll0m/article71785968.ece/alternates/LANDSCAPE_1200/20261125303L.jpg"
+    },
+    {
+      "title": "Supreme Court allows Bilkis Bano to intervene in appeals by two gangrape convicts",
+      "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-07T06:29:38.000Z",
+      "summary": "Supreme Court allows Bilkis Bano to intervene in two convicts’ appeal against life terms in the 2002 Gujarat riots gangrape case.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/mlyi73/article71785977.ece/alternates/LANDSCAPE_1200/bilkis_banoo_03.jpg"
+    },
+    {
+      "title": "Supreme Court notes Govt.’s new panel to review UGC diversity rules, declines to press for names",
+      "url": "https://www.thehindu.com/news/national/supreme-court-notes-govts-new-panel-to-review-ugc-diversity-rules-declines-to-press-for-names/article71786467.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-07T09:35:33.000Z",
+      "summary": "Supreme Court defers panel composition dispute, orders review report on UGC diversity rules within eight weeks, invites public input online.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/news/national/owfv1y/article66725886.ece/alternates/LANDSCAPE_1200/NKV-UGC.jpg"
+    },
+    {
+      "title": "Norway government secures backing for its budget, averting collapse, Norwegian media report",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmVLbmJveTYzb3FaN1VqUGFHWk5wRF9mSWVmMlp3Qk40SENMZ1AtM1RPRDI0Yms5azdsUlM4RFAyWHpiclYzb0F0Y2IwX0JUOG9RazVGamVHaXV1RVkwcUxFSXBFM2hxSm1YN1VvMEdoZ0ZDVFBEY2Y1VVI2Wlg4ZlNzRi1aTU9PMk5HMjlGTlY3UDNsM1NaMTBZT2xYQmRSLVRBVFdDVWtmUQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Mon, 07 Dec 2026 08:39:10 GMT",
+      "summary": "Reuters: Norway government secures backing for its budget, averting collapse, Norwegian media report.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Mon, 07 Dec 2026 05:16:33 GMT",
+      "summary": "Reuters: UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Novo Nordisk to launch its Wegovy weight-loss pill in Denmark",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVpJWVdJajcyeXg4Y09fV2YtQUxmZEU3Q1NWVlNaRzhWUnAtbUhpWngzNHpzN3drNG1ER1YwTEpOQ1pkcGlOWEQ1RnpEam9WT0g0eXl3YkpwV0wxbGxHeUlfazJQRmJ5UnN5SHpHUTFMTEw1bWxjMEFkdkVlSkV4YXFSemFtcmNKZC1fdlE1U0Q5NW0tTFVfY1A3Q2pQanBvUHl5RVk0RFA?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Mon, 07 Dec 2026 08:23:18 GMT",
+      "summary": "Reuters: Novo Nordisk to launch its Wegovy weight-loss pill in Denmark.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXdjMk5uai12bVBOTGVTbnZWNXdzS2ZUTUZ1Rk4zRlIwMGVOT3VmRjBRZ1JaVGE2TG1FQ01KOWRUeklTcS05ZDVpbzBKZGJqSXNmWU54RVBlcUdZTi02cEFvV0N6d09LRnJXSHRLYWlPSFhsQTNsNHlSNU9KejdDZGtsVXlFRHhXZWpEdVNkWTRwZFk4TVZaeXlZSE5NSVFVX2ZIcjEwSlIxLXpZS3BCTWhHZEl3ZVNPanlWRA?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Mon, 07 Dec 2026 10:47:34 GMT",
+      "summary": "Reuters: Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "China touts new era of military capability at air show as US officers look on",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRWlCZ19pMjZJRGJqOGQwWjRNQTZBVXBnLURLMWwzcVF3QV95SHpKWVE1b05SQlJ6VENjY1BaaE0xdjVIQllZZjREQkYtcWNRVWNsVXUwNUxhWVh2OWJLN2dVTTJ6dHpXMWlLempLQ3ZpVXdrN3FLVTQ0V2FYM1oyWGtYNHVqU3FfNUNHLVJJU2pmRGQ1MnUzVVBQcFBmYzJDcVV4NGdValhzelhiUFI2V0Y4UTNnMDZGMHFFM1dudGF1MjQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Mon, 07 Dec 2026 08:23:40 GMT",
+      "summary": "Reuters: China touts new era of military capability at air show as US officers look on.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7297.07,
+      "previousClose": 7405.98016,
+      "change": -108.91016,
+      "percentChange": -1.4705704,
+      "direction": "down",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 24186.78,
+      "previousClose": 24773.0007,
+      "change": -586.2207,
+      "percentChange": -2.3663695,
+      "direction": "down",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1890.48,
+      "previousClose": 1883.4200635,
+      "change": 7.0599365,
+      "percentChange": 0.37484464,
+      "direction": "up",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22351.86,
+      "previousClose": 22272.52016,
+      "change": 79.33984,
+      "percentChange": 0.35622302,
+      "direction": "up",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 59623.36,
+      "previousClose": 59944.7311,
+      "change": -321.3711,
+      "percentChange": -0.5361123,
+      "direction": "down",
+      "sessionDate": "2026-12-07"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 84199.85,
+      "previousClose": 83796.93594000001,
+      "change": 402.91406,
+      "percentChange": 0.47923046,
+      "direction": "up",
+      "sessionDate": "2026-12-07"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "summary": "hy.tencent.ai: Making open-source models reliable research assistants for mathematicians.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "publishedAt": "2026-12-07T03:31:52.000Z",
+      "summary": "🎉 FreeCAD 26.3 is out! This is the first release on our new schedule of three releases per year with calendar-based version numbers, so 26.3 follows 1.1: nothing was skipped and nothing was renamed...",
+      "thumbnailUrl": "https://opengraph.githubassets.com/3aaf91ec2d30716006ee14e81b2420c4bb5a8c5470727170f504d71d1fe9690b/FreeCAD/FreeCAD/releases/tag/26.3"
+    },
+    {
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "publishedAt": "2026-12-07T03:19:31.000Z",
+      "summary": "I failed. • The bounty I really earnestly wanted to win. (source) …",
+      "thumbnailUrl": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "publishedAt": "2026-12-06T20:29:13.000Z",
+      "summary": "reuters.com: NSA weighing restrictions on AI-powered cryptography work."
+    },
+    {
+      "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "publishedAt": "2026-12-07T03:41:28.000Z",
+      "summary": "chetaslua.github.io: Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Anonymous Lean proof of resolution of singularities",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "publishedAt": "2026-12-07T01:58:58.000Z",
+      "summary": "math.ias.edu: Anonymous Lean proof of resolution of singularities."
+    },
+    {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "publishedAt": "2026-12-06T16:20:37.000Z",
+      "summary": "A Zürich law firm",
+      "thumbnailUrl": "https://www.dogatekin.com/_app/immutable/assets/og-cover.BzMODwWE.jpg"
+    },
+    {
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "publishedAt": "2026-12-06T21:33:36.000Z",
+      "summary": "The firmware for MediaTek MT7601U USB NICs. Contribute to matu6968/open-mt7601u-fw development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/14875ae97e99b587aa9e74e899b83773a0c8d509fff3a76f6e54d9535b620f20/matu6968/open-mt7601u-fw"
+    },
+    {
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "publishedAt": "2026-12-06T21:26:22.000Z",
+      "summary": "Build KinDesk on Mac with MedGemma 2 MLX: isolated family vaults, lab PDFs, LOINC/FHIR R4, Seatbelt math & Swift app.",
+      "thumbnailUrl": "https://ashutoshai.com/showcase/media/guides/local-family-medical-companion/og.jpg"
+    },
+    {
+      "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+      "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "summary": "Intel's Hyper-Threading technology, which provides two virtual threads per CPU core, has been a topic of debate in recent years as Intel has reduced its reliance on this technology. In late November, Intel released a document highlighting a flaw in Hyper-Threading that affects 12th Gen Core...",
+      "thumbnailUrl": "https://www.techpowerup.com/img/Sodzxmlgz2ea72tq.jpg"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Refgrow 3.0",
+      "tagline": "Turn your users into affiliates, inside your app",
+      "url": "https://www.producthunt.com/products/refgrow",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-07T02:20:13-08:00"
+    },
+    {
+      "name": "Centaur Video",
+      "tagline": "Create more human videos with help of an AI harness.",
+      "url": "https://www.producthunt.com/products/centaur-video",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-07T02:57:17-08:00"
+    },
+    {
+      "name": "Ante",
+      "tagline": "The knowledge base for the AI era",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-07T02:51:30-08:00"
+    },
+    {
+      "name": "HippO",
+      "tagline": "Your workstation's AI coding agents, in your pocket",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-07T02:43:49-08:00"
+    },
+    {
+      "name": "Hook Demo",
+      "tagline": "Social content for your app, cut from your own footage",
+      "url": "https://www.producthunt.com/products/hook-demo",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-07T03:00:37-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: Israel’s Eisenkot says he has votes to oust Netanyahu and form government (The new government, announced by former military chief Gadi Eisenkot after weeks of tumultuous negotiations, must be approved by Israel’s parliament); Birth of rare polar bear triplets celebrated at Danish wildlife park (The park’s chief zoologist described the births as a boost for European breeding efforts); and Iran ends legal limbo for women who use motorcycles (A law taking effect this month will open motorcycle license applications to women, who as riders have drawn unwanted scrutiny from law enforcement).",
+        "Markets leaned lower, with 4 of 7 tracked indexes down; NASDAQ Composite down 2.37% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Making open-source models reliable research assistants for mathematicians (hy.tencent.ai: Making open-source models reliable research assistants for mathematicians); FreeCAD 26.3 released, moving to three releases a year (🎉 FreeCAD 26.3 is out! This is the first release on our new schedule of three releases per year with calendar-based version numbers, so...); and I spent $715 trying to claim the Pangram bounty using the LessWrong corpus (I failed. • The bounty I really earnestly wanted to win. (source) …).",
+        "Product Hunt features Refgrow 3.0 (Turn your users into affiliates, inside your app), Centaur Video (Create more human videos with help of an AI harness), and Ante (The knowledge base for the AI era)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-07T11:01:59.303Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-07",
+    "warnings": []
+  }
+}
