@@ -1,0 +1,510 @@
+{
+  "headlines": [
+    {
+      "title": "U.K. intelligence agency encourages sleuths to solve cryptic Christmas card",
+      "url": "https://www.washingtonpost.com/world/2026/12/10/uk-intelligence-agency-encourages-sleuths-solve-cryptic-christmas-card/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 15:45:00 +0000",
+      "summary": "The card is sent to top diplomats and the head of intelligence agencies around the world. Code-breakers have to solve seven puzzles and a final challenge.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Putin boasts about war gains and nuclear weapons in year-end news conference",
+      "url": "https://www.washingtonpost.com/world/2026/12/10/russian-president-putin-boasts-about-war-gains-nuclear-weapons-news-conference/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 15:39:14 +0000",
+      "summary": "President Vladimir Putin kicked off the annual event, one of his rare moments of engagement with the public, by promising Russia's \"inevitable\" victory in Ukraine.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "After an 8-year journey, a pair of probes can now start unlocking Mercury’s mysteries",
+      "url": "https://www.washingtonpost.com/world/2026/12/10/bepicolombo-mission-puts-probes-mercurys-orbit-after-8-year-journey/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 14:34:33 +0000",
+      "summary": "Having achieved one of the most technically complex planetary voyages ever flown, scientists hope to answer questions about the evolution of our solar system.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Navi Pillay, a judge vilified by Trump, receives her Nobel Peace Prize",
+      "url": "https://www.washingtonpost.com/world/2026/12/10/navi-pillay-receives-nobel-peace-prize-oslo/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 14:30:00 +0000",
+      "summary": "The Nobel committee’s decision to award the South African jurist the prize was met with backlash from both President Donald Trump and the Israeli government.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "U.S. and Italy are going to build the first human habitat on the moon",
+      "url": "https://www.washingtonpost.com/technology/2026/12/10/us-italy-are-going-build-first-home-moon/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 13:30:00 +0000",
+      "summary": "The Italian Space Agency will design the habitat and NASA will deliver it to the lunar surface as part of a broader Moon Base project to build humanity's first outpost beyond Earth.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Israel’s Knesset to vote on an Eisenkot-led government as Netanyahu faces ouster",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/israel-live-eisenkot-faces-knesset-vote-to-form-new-government",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-10",
+      "summary": "Ex-General Gadi Eisenkot seeks vote of confidence to form a minority government, more than six weeks after elections.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/14511903-1796919310.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Hezbollah supporters take to Beirut’s streets to protest against government",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/lebanon-protests-live-hezbollah-supporters-take-to-the-streets-of-beirut",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-10",
+      "summary": "Hezbollah supporters demonstrate in capital in what they have labelled an 'existential' fight against authorities.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-10T132724Z_1305702228_RC215PAOB5P2_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-PROTESTS-1796912233.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+      "url": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-10",
+      "summary": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1ac58b02-1796916619.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-10",
+      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/08/reuters_6a90383f-1787836479.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Iran war updates: Tehran says US strengthening military presence in region",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-10",
+      "summary": "These were the updates on the US-Israel war on Iran, as well as Israel's attacks on Gaza, Lebanon, from Dec 10, 2026.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6afb12016e6c-1794839041.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 10 Dec 2026 09:58:59 -0500",
+      "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F82%2Fa96ec40b4e4a959fad9cd68089a7%2Ffarflungpostcard-kenya.jpg"
+    },
+    {
+      "title": "How Nvidia has tried to influence congressional regulation",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 10 Dec 2026 09:13:46 -0500",
+      "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3c%2Fb0f006fb4b239c04d864cf280dc1%2Fgettyimages-2307483624.jpg"
+    },
+    {
+      "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 10 Dec 2026 08:40:28 -0500",
+      "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x3872+0+0/resize/6000x3872!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fed%2F53b31a504f86ade15c43b48ef2af%2Fgettyimages-2304499362.jpg"
+    },
+    {
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 10 Dec 2026 08:18:59 -0500",
+      "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg"
+    },
+    {
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 10 Dec 2026 07:19:15 -0500",
+      "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "thumbnailUrl": "https://feeds.npr.org/1001/undefined"
+    },
+    {
+      "title": "US Fed hikes interest rate to tame persistent inflation",
+      "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b19a80ce4b03ebf851a142e.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-10",
+      "summary": "NEW YORK -- The US Federal Reserve on Wednesday raised its target range for the federal funds rate by another 25 basis points to 4-4.25 percent to tame persistent inflation.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/10/6b19d236e4b03ebf74654684.jpeg"
+    },
+    {
+      "title": "China-backed rail link launch generates buzz",
+      "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b19e599e4b03ebf851a1459.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-10",
+      "summary": "In Bentong, a key agricultural and ecotourism hub in Malaysia's Pahang state, expectations are running high as the East Coast Rail Link prepares to launch its first phase of commercial operations on Saturday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/10/6b19e599e4b03ebf7465471a.jpeg"
+    },
+    {
+      "title": "European executives eye prospects in China",
+      "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b19e233e4b03ebf851a144b.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-10",
+      "summary": "Ahead of the upcoming G20 summit in Miami, Florida, in the United States, European business leaders have highlighted the opportunities arising from China's continued opening-up and its evolving domestic market, calling for closer international economic cooperation amid growing protectionism and uncertainties.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/10/6b19e233e4b03ebf746546d1.jpeg"
+    },
+    {
+      "title": "Key railway link serves growing needs in Nigeria",
+      "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b1a0327e4b03ebf851a1556.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-10",
+      "summary": "LAGOS — At Mobolaji Johnson Railway Station in Lagos, Nigeria's commercial hub, Judith Anibire was waiting to board an afternoon train to Ibadan, a southwestern city in the West African country.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/10/6b1a0327e4b03ebf74654ab7.png"
+    },
+    {
+      "title": "'Horrifying News': UN speaks out after Chinese worker dies in NYC subway attack",
+      "url": "https://www.chinadaily.com.cn/a/202612/10/WS6b19d331e4b03ebf851a1430.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-10",
+      "summary": "The death of Chinese national Liang Jiecai following an assault on the New York City subway has drawn widespread attention in both China and the United States. In response to a question from China Daily, a UN spokesperson said the organization was \"very saddened by this horrifying news\", stressed the importance of respecting the rights and dignity of migrants worldwide, and expressed confidence that New York City authorities would take \"prompt and effective action.\"",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/10/6b19d331e4b03ebf7465468e.jpeg"
+    },
+    {
+      "title": "What is the Sagarmala scheme all about? | Explainer",
+      "url": "https://www.thehindu.com/news/national/what-is-the-sagarmala-scheme-all-about-explainer/article71798706.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-10T07:53:23.000Z",
+      "summary": "Sagarmala 2.0 accelerates port-led development to boost logistics, connectivity, and coastal industries, with reforms, island projects, and competitive funding.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/j3pan6/article71798898.ece/alternates/LANDSCAPE_1200/CHENNAI%20PORT%20TRUST%20HARBOUR%20CONTAINER%20TERMINAL%20CARGO%20SHIPPING_06.jpg"
+    },
+    {
+      "title": "Bihar Educator ‘Khan Sir’ injured in road accident in Bhojpur",
+      "url": "https://www.thehindu.com/news/national/bihar/khan-sir-injured-in-road-accident-in-bihars-bhojpur/article71799136.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-10T10:01:06.000Z",
+      "summary": "Khan Sir injured in a Bihar road accident; police probe launched, he and driver hospitalized after early-morning crash near Koelwar toll plaza.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/ipiymp/article71799157.ece/alternates/LANDSCAPE_1200/two%20frame%203.jpg"
+    },
+    {
+      "title": "Supreme Court permits preparations for Uroos, but disallows flag-hoisting at ‘disputed spot’ on Thirupparankundram Hill",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/supreme-court-allows-urs-bars-flag-hoisting/article71798859.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-10T07:42:56.000Z",
+      "summary": "SC allows Thirupparankundram dargah Urs; prohibits flag hoisting at disputed site, permits flag inside mosque under CRPF, bans non-veg activities.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/365ww6/article71798865.ece/alternates/LANDSCAPE_1200/9871_9_12_2026_19_31_52_3_DARGA__03.JPG"
+    },
+    {
+      "title": "Modi government using delimitation to weaken Opposition; 850-seat Lok Sabha will resemble Chinese legislature: Kharge",
+      "url": "https://www.thehindu.com/news/national/cwc-meeting-delimitation-bill-discussion/article71798803.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-10T07:29:21.000Z",
+      "summary": "Congress leader Kharge accuses Modi govt of using delimitation to weaken opposition and expand Lok Sabha, undermining democracy and SC/ST representation.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/fvapkl/article71798849.ece/alternates/LANDSCAPE_1200/WhatsApp%20Image%202026-12-10%20at%2011.48.14.jpeg"
+    },
+    {
+      "title": "Rohit Pawar questions Jayant Patil's 'with Opposition' claim, asks why he attended dinner diplomacy",
+      "url": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-questions-jayant-patils-with-opposition-claim-asks-why-he-attended-dinner-diplomacy/article71799280.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-10T10:54:49.000Z",
+      "summary": "Rohit Pawar questions Jayant Patil’s Opposition stance after dinner diplomacy amid NCP(SP) speculation on NDA ties and delimitation debates.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/ks2u2j/article71799341.ece/alternates/LANDSCAPE_1200/20261210062L.jpg"
+    },
+    {
+      "title": "Trump says US will extend trade truce with China",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 15:55:03 GMT",
+      "summary": "Reuters: Trump says US will extend trade truce with China.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "EU delays budget showdown to January after Spain says it cannot agree deal this month",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 15:32:11 GMT",
+      "summary": "Reuters: EU delays budget showdown to January after Spain says it cannot agree deal this month.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Putin sticks to Ukraine war demands as Russians ask when it will end",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFBZamtTTEtLMkwtYjkzTkxsbXhTaTBPWTNIa212UXlpRjFYdGVKVVFVMFZ3aHlmVEgtQW9tMVh3V0FOcnVPNmZPX2wteXNKSm96emtzeURINVMyU0xaTzZVTVU5RTlCSzJiZkloT3otSkhob2ZhemZURlVvNnRocmIycW5Db2lvU3ZReFhJOEtiS2RubG01ZjNxVFkyRGxNLXhWVzNzVFE0WVk?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 15:24:50 GMT",
+      "summary": "Reuters: Putin sticks to Ukraine war demands as Russians ask when it will end.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPallOcFVfMDFwaEZmSHRpY1lTdmxrTmtwaGszVFQtOU1tSWJ6SHVSaDRoejVfY3J5Sy0yQzFYblZTWTliNU9mNDktSTFPV3R2OUlBZk1lRkp1Xy1tUzFxXzFoclFIMDV6MFFLSm5UX20yTlJQaE1Lb0ZiNXJSejlEYXlxNXdMVFVSY3VxcFBQQWRnTF84YmpaLUMyUEluUGM0dVVDY1NndGFXWGQtX2FFc3hWVzlvTEk?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 14:37:11 GMT",
+      "summary": "Reuters: Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Greenland prefers Denmark ties over US, but PM says he cannot rule out US influence efforts",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2hZVG1WUDFwVGcxVTA5YzRyRENXM1o4Q0dXNUFDd0pKbjNzUktrRG9CcDZPUUNpYkFicGw4dENxbnV1Tk9fbmsyUTNYZThlZ0FwcHpvbW01ajdobGRaZlFvVjZCYlNGd0UyOVJfMXAxM1BsM0VNVmRjUEIyaXZQeHE3VF96V0pCbmhQNkh0SFptcXRFeWdSYnhjeUlISEw5U19oT3VSbG11U05QX1A1RnFSY3lwQkE2X0kyVQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Thu, 10 Dec 2026 11:32:10 GMT",
+      "summary": "Reuters: Greenland prefers Denmark ties over US, but PM says he cannot rule out US influence efforts.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7128.62,
+      "previousClose": 7258.0697,
+      "change": -129.4497,
+      "percentChange": -1.7836213,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 23651.7,
+      "previousClose": 24063.38164,
+      "change": -411.68164,
+      "percentChange": -1.710791,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1870.64,
+      "previousClose": 1890.92003,
+      "change": -20.28003,
+      "percentChange": -1.072416,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22424.43,
+      "previousClose": 22443.289375,
+      "change": -18.859375,
+      "percentChange": -0.08403125,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 59814.04,
+      "previousClose": 59354.98922,
+      "change": 459.05078,
+      "percentChange": 0.7733988,
+      "direction": "up",
+      "sessionDate": "2026-12-10"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 83968.29,
+      "previousClose": 84512.45405999999,
+      "change": -544.16406,
+      "percentChange": -0.64388627,
+      "direction": "down",
+      "sessionDate": "2026-12-10"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "publishedAt": "2026-12-10T12:11:35.000Z",
+      "summary": "GitHub Sponsors never paid out OpenFreeMap",
+      "thumbnailUrl": "https://hyperknot.com/og/blog/github-sponsors-fee-bug.png"
+    },
+    {
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "publishedAt": "2026-12-10T11:14:54.000Z",
+      "summary": "Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of 50,000 by the end of 2028.",
+      "thumbnailUrl": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg"
+    },
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "publishedAt": "2026-12-10T12:50:21.000Z",
+      "summary": "Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/f0573e2e61fb5abbc069349c2f1299afec0ad71a173b77b06f6568993d373dc5/QwenLM/Qwen-SVG"
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "publishedAt": "2026-12-10T14:04:16.000Z",
+      "summary": "AlphaFold Kinome is our new molecular biology model built on AlphaFold 3 that predicts how kinases switch proteins on and off to map cellular signaling.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "publishedAt": "2026-12-10T10:10:33.000Z",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet.",
+      "thumbnailUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png"
+    },
+    {
+      "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+      "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+      "publishedAt": "2026-12-09T12:09:04.000Z",
+      "summary": "Rivaroxaban, adalimumab, empagliflozin: Someone actually has to come up with generic drug names like these.",
+      "thumbnailUrl": "https://ca-times.brightspotcdn.com/dims4/default/5688b60/2147483647/strip/true/crop/2700x1418+0+191/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd9%2Fb4%2F460a388f4ad295c6993fe1f6c0c4%2Fla-fi-generic-drugs-1.jpg"
+    },
+    {
+      "title": "Programming Vehicles in Games",
+      "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+      "publishedAt": "2026-12-10T12:48:51.000Z",
+      "summary": "The fundamental principles needed to get a functional vehicle in your game.",
+      "thumbnailUrl": "https://wassimulator.com/media/legacy/bsc_talk_splash.jpg"
+    },
+    {
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "publishedAt": "2026-12-10T04:39:10.000Z",
+      "summary": "Open an app. You're in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/8d99656cd8db361850f5143168b1ac28db124d34ec51c778750f518d3765f8ea/tiann/iDroid"
+    },
+    {
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "publishedAt": "2026-12-10T10:00:28.000Z",
+      "summary": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called",
+      "thumbnailUrl": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-1024x819.jpg"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "publishedAt": "2026-12-09T18:16:47.000Z",
+      "summary": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
+      "thumbnailUrl": null
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Programmable Tooltip for Mac",
+      "tagline": "Select text and instantly run any custom action you created",
+      "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-10T06:14:23-08:00"
+    },
+    {
+      "name": "Spark",
+      "tagline": "Visual library for Mac",
+      "url": "https://www.producthunt.com/products/spark-38f7809f-8353-4249-8ae1-fbce08eadf61",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-10T08:22:33-08:00"
+    },
+    {
+      "name": "Dotmail by OpenAI",
+      "tagline": "Give your ChatGPT agent its own email address",
+      "url": "https://www.producthunt.com/products/openai",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-10T07:10:26-08:00"
+    },
+    {
+      "name": "Smooth AI",
+      "tagline": "Real-time AI for global professionals",
+      "url": "https://www.producthunt.com/products/smooth-ai-2",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-10T08:14:03-08:00"
+    },
+    {
+      "name": "Gemini Minis",
+      "tagline": "An agent model built for privacy and teamwork",
+      "url": "https://www.producthunt.com/products/g-suite-2",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-10T08:02:00-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: U.K. intelligence agency encourages sleuths to solve cryptic Christmas card (The card is sent to top diplomats and the head of intelligence agencies around the world. Code-breakers have to solve seven puzzles and a final challenge); Putin boasts about war gains and nuclear weapons in year-end news conference (President Vladimir Putin kicked off the annual event, one of his rare moments of engagement with the public, by promising Russia's \"inevitable\" victory in Ukraine); and After an 8-year journey, a pair of probes can now start unlocking Mercury’s mysteries (Having achieved one of the most technically complex planetary voyages ever flown, scientists hope to answer questions about the evolution of our solar system).",
+        "Markets leaned lower, with 6 of 7 tracked indexes down; S&P 500 down 1.78% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: GitHub Sponsors took a $1k fee on a $1k donation (GitHub Sponsors never paid out OpenFreeMap); Danish nonprofit Facebook alternative passed its two-year user goal in two days (Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of 50,000 by the end...); and Qwen-SVG (Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub).",
+        "Product Hunt features Programmable Tooltip for Mac (Select text and instantly run any custom action you created), Spark (Visual library for Mac), and Dotmail by OpenAI (Give your ChatGPT agent its own email address)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-10T16:25:44.730Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-10",
+    "warnings": []
+  }
+}
