@@ -1,0 +1,507 @@
+{
+  "headlines": [
+    {
+      "title": "U.K. investigates alleged breach of public figures’ passport data",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 16:04:39 +0000",
+      "summary": "A cybersecurity researcher claimed he accessed passport details of Prince Harry and Meghan, OpenAI chief Sam Altman, Microsoft co-founder Bill Gates and others.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Pope calls on clerics to go beyond legal obligations to report abuse",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/pope-calls-clerics-go-beyond-legal-obligations-report-abuse/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 16:00:00 +0000",
+      "summary": "A recent Vatican report noted that survivors “regularly raised accounts of manipulation and gaslighting as part of cover-up efforts\" by church authorities.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "For Israel’s new prime minister, the challenge is just beginning",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/israels-new-prime-minister-challenge-is-just-beginning/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 15:06:13 +0000",
+      "summary": "To win back overseas support, Gadi Eisenkot will have to show progress toward peace in the West Bank, Gaza and Iran — steps likely to draw an outcry from Benjamin Netanyahu and his conservative base.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "U.S. Embassy in Ukraine closes temporarily after major missile attack on Kyiv",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/us-embassy-closes-temporarily-after-major-missile-attack-kyiv/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 13:50:00 +0000",
+      "summary": "Ukrainian President Volodymyr Zelensky said Moscow had launched 16 ballistic missiles at the capital and the southeastern city of Dnipro in less than an hour. The embassy was not struck.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Punch the monkey, who captured hearts around the world, dies in Japan",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/punch-monkey-who-captured-hearts-around-world-dies-japan/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 12:24:21 +0000",
+      "summary": "The 16-month-old macaque had been abandoned by his mother soon after his birth and became famous on social media for his bond with a stuffed toy.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "After Ocasio-Cortez passes on White House, what do US progressives do now?",
+      "url": "https://www.aljazeera.com/news/2026/12/11/after-ocasio-cortez-passes-on-white-house-what-do-us-progressives-do-now",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-11",
+      "summary": "The search for the movement’s new standard-bearer is under way as the 2028 presidential election prepares to kick off.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-07-22T230538Z_1073949601_RC29JMAZI44X_RTRMADP_3_USA-DEFENSE-CONGRESS-1796999187.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "IRGC says 2 oil tankers have exploded after hitting mines in Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-11",
+      "summary": "One of the tankers was north of Qeshm Island, and the other was in the eastern part of the strait, says IRGC Navy.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26324612330274-1796111802.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-11",
+      "summary": "Two separate attacks on buses in Zaporizhzhia kill at least 25 as Russia also hits a key bridge in Ukraine's capital.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bfe503e92-1796996688.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+      "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-11",
+      "summary": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1bed1314c3-1796992275.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+      "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-11",
+      "summary": "Rebel group blocks road access and cuts telecommunications and internet services in the besieged city.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1bdbbacfbe-1796987834.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 11 Dec 2026 08:55:39 -0500",
+      "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x5075+0+0/resize/7612x5075!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg"
+    },
+    {
+      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 11 Dec 2026 07:14:30 -0500",
+      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "thumbnailUrl": "https://feeds.npr.org/1001/undefined"
+    },
+    {
+      "title": "Will this law lower your electricity bill?",
+      "url": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 11 Dec 2026 07:00:00 -0500",
+      "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+      "thumbnailUrl": "https://feeds.npr.org/1001/undefined"
+    },
+    {
+      "title": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 11 Dec 2026 06:39:40 -0500",
+      "summary": "McLean's career spanned five decades and included 20 solo albums. But his legacy will always be defined by his 1971 eulogy to American innocence \"American Pie.\"",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg"
+    },
+    {
+      "title": "Life-changing advice from NPR's most popular self-help stories of 2026",
+      "url": "https://www.npr.org/2026/12/11/nx-s1-6065514/life-changing-advice-npr-most-popular-self-help-stories-2026",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 11 Dec 2026 05:01:00 -0500",
+      "summary": "Expert tips from our most read stories of the year: how to boost self-esteem, get a better night's sleep, avoid \"forever chemicals\" and more.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5333x3000+0+0/resize/5333x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fb0%2F47bee3ee42fead770807a73267cc%2F261207-lk-top10-16x9.png"
+    },
+    {
+      "title": "Eisenkot sworn in as Israeli prime minister after winning vote in parliament",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b0abbe4b03ebf851a17ff.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JERUSALEM - Former military chief Gadi Eisenkot was sworn in as Israel's prime minister on Thursday after his government won a 58-50 confidence vote in parliament, ending Benjamin Netanyahu's latest term in office with support from Arab lawmakers outside the coalition.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b3cbce4b03ebf74655a54.png"
+    },
+    {
+      "title": "Ties with Beijing underscored in Putin's remarks",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b38dde4b03ebf851a1864.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "MOSCOW — Russian President Vladimir Putin said that relations with China were among key priorities of Russia's foreign policy, as he held his annual year-end news conference on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b38dde4b03ebf746559e1.png"
+    },
+    {
+      "title": "China to help tackle global water scarcity",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4f29e4b03ebf851a18bc.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "China's approach to water management drew broad recognition at the 2026 United Nations Water Conference in Abu Dhabi, capital of the United Arab Emirates, this week, with Beijing voicing readiness to help turn global pledges into action on a crisis affecting billions of people.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4f29e4b03ebf74655b2c.jpeg"
+    },
+    {
+      "title": "EU trade shift to weaken its own strength",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b56fde4b03ebf851a190f.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "The European Union's newly unveiled trade defense measures point to a worrying trend toward pan-securitization and politicization of trade policy, threatening the group's competitiveness and further fragmenting the global economy, experts say.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b56fde4b03ebf74655bb6.jpeg"
+    },
+    {
+      "title": "South Sudan hunger crisis to hit over half population in 2027: UN report",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e76e4b03ebf851a18ad.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JUBA - About 8.7 million people in South Sudan, representing 58 percent of the population, are projected to face crisis-level food insecurity or worse during the April-July 2027 lean season, according to a United Nations-backed report released on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4e75e4b03ebf74655aef.jpeg"
+    },
+    {
+      "title": "SC agrees to consider T.N. Chief Secretary’s plea for exemption from appearance in Thirupparankundram contempt case",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/sc-agrees-to-consider-tn-chief-secretarys-plea-for-exemption-from-appearance-in-thirupparankundram-contempt-case/article71802978.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-11T06:25:16.000Z",
+      "summary": "The Supreme Court agrees to consider Tamil Nadu Chief Secretary M. Sai Kumar's plea to skip the December 15 appearance in the Thirupparankundram deepathoon contempt case.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/7zv57c/article71802972.ece/alternates/LANDSCAPE_1200/PTI11_28_2026_000280A.jpg"
+    },
+    {
+      "title": "CEC Gyanesh Kumar urges Manipur to vote in large numbers as ECI team reviews poll preparedness",
+      "url": "https://www.thehindu.com/news/national/manipur/election-commission-manipur-visit-poll-preparedness-review-briefing/article71803021.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-11T06:48:48.000Z",
+      "summary": "ECI reviews Manipur poll readiness and urges heavy voter turnout ahead of Assembly elections, amid past ethnic unrest and looming 2027 expiry.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/7rz2cu/article71803039.ece/alternates/LANDSCAPE_1200/20261210545L.jpg"
+    },
+    {
+      "title": "Forced listing of Tata Sons is coerced transfer of control: Rahul Gandhi",
+      "url": "https://www.thehindu.com/news/national/forced-listing-of-tata-sons-is-coerced-transfer-of-control-rahul-gandhi/article71802657.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-11T03:55:49.000Z",
+      "summary": "Rahul Gandhi calls Tata Sons listing a forced, covert transfer of control, urging corporate India’s silence amid a high-stakes dispute.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/je3alv/article71802673.ece/alternates/LANDSCAPE_1200/RAHUL%20GANDHI%20PC%20DELHI%2019.JPG"
+    },
+    {
+      "title": "Delhi HC allows Anmol Bishnoi to attend father’s funeral virtually from jail",
+      "url": "https://www.thehindu.com/news/national/delhi-hc-allows-anmol-bishnoi-to-attend-fathers-funeral-virtually-from-jail/article71803360.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-11T08:52:20.000Z",
+      "summary": "Delhi HC allows Anmol Bishnoi to attend his father’s funeral virtually from jail, with strict conditions to prevent misuse of the VC facility.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/b59ani/article71803362.ece/alternates/LANDSCAPE_1200/PTI11_19_2025_000234B.jpg"
+    },
+    {
+      "title": "BJP people are ‘chors’, stole from Ram temple and now coming to loot Mathura: Rahul Gandhi",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjp-people-are-chors-stole-from-ram-temple-and-now-coming-to-loot-mathura-rahul-gandhi/article71803676.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-11T10:49:23.000Z",
+      "summary": "Rahul Gandhi launched the Congress campaign for the U.P. polls in Mathura, calling BJP people \"chors\" and attacking the delimitation Bill vote.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/k3tdhp/article71803704.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000197B.jpg"
+    },
+    {
+      "title": "US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNejkwX2k2NFpNUWx4ZktpZHNiUG43cmtSUjB2ZHdBOFBKZkpCTTVFSEtYUVN5QXg3YWozTjRqUTFzZkJuWTdjWXJ6VTF4X2lUU1dNS1Vwa2s1Y1lmd3Z3VEFET3BfbF8wMmdfQVhSaUN2bXRNTzBmMzBzaTh5V1VxNlh6UWl4NHRYWEVNak1vblRNV2J6Ul96cmY2RjdMLTQyckkxV01oNlBmZEs4VEhNZF9R?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 16:10:18 GMT",
+      "summary": "Reuters: US Senate Democrats probe Trump's use of $300 million TikTok settlement for arch.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Volvo Cars shares fall as CEO says it faces critical situation",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRzR1VncwV1g3OXdZWFVPcHdxbFJkN0FhYjhSazZOSEpJSnUtcDRiS29oYVI0aldtN1V2SmNvTzk4Y1FfNWpVZHJaQ2phRndleHp5dm5jRmhfbV9hMF9sV21iT0ZMZmY2b1BhLXJ2dDRrZ2ZfQ2xRbElLZURsVVNueGUzdEZ6R1lNM2dYdFpkOEhKMS1iU3NGcXpTQVk3SnZDSGVQaEg4ZmpTbnB4UmFwaEVZVllqQ3UyVEJSejV2dEduaDA?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 16:47:49 GMT",
+      "summary": "Reuters: Volvo Cars shares fall as CEO says it faces critical situation.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Brigadier general, two other Ukrainian officers killed in Kyiv car blast",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSUE2QzZ3dUpmeFpla19nUDhHTHlYaVhndS1vSi1PeXFubUxJT1hMeWVtUWRFMnl4aVNTYmtFTFZXSlpRSVAtcWVFQ216WHNpVHdzcl9WTk1YMmtreXoza2p2Y3BUV3pyalFYcmIxdHhUN202Y08xUmh1NXRIZVZFbzZlN1dTVnFxQ1Bvc3dUTUtyaGdqXzJOSVd2WWtWNUoxaWFNTnAxaTdwdmJqZVJ0UU5jUWc5T3NW?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 16:30:17 GMT",
+      "summary": "Reuters: Brigadier general, two other Ukrainian officers killed in Kyiv car blast.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "EU expected to lift sanctions on Venezuela's Rodriguez, sources say",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 14:09:45 GMT",
+      "summary": "Reuters: EU expected to lift sanctions on Venezuela's Rodriguez, sources say.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "EXCLUSIVE: Burnham will use G20 presidency to tell Moscow hard truths - UK official",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU2gtRE9OMEpSNHV1enZyaFg2T3RhMzRHc2lqa2NMRFJTeGhQR3p4ZElBR1JDUVdxWUNFTEJCLVd2R2g3MVJhUkI1YnVTV1pYajFEZTlPWl9OeXcxbjlZSndBNFNKSDVYcEN0enEyWlhqSS1DYmxSYWZ6cGNIMW1SMkg2VE1fc1BjLXRhcUZBTURobG5XcHpPak0tVUtaSWdjNUJrN084ZWJIcnprTXhBR093?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 12:42:43 GMT",
+      "summary": "Reuters: EXCLUSIVE: Burnham will use G20 presidency to tell Moscow hard truths - UK official.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7098.5,
+      "previousClose": 7046.569824,
+      "change": 51.930176,
+      "percentChange": 0.736962,
+      "direction": "up",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 23615.19,
+      "previousClose": 23334.33844,
+      "change": 280.85156,
+      "percentChange": 1.2036172,
+      "direction": "up",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1854.45,
+      "previousClose": 1867.670093,
+      "change": -13.220093,
+      "percentChange": -0.7078388,
+      "direction": "down",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22227.41,
+      "previousClose": 22424.42953,
+      "change": -197.01953,
+      "percentChange": -0.87859327,
+      "direction": "down",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 57564.61,
+      "previousClose": 59814.0397,
+      "change": -2249.4297,
+      "percentChange": -3.7607052,
+      "direction": "down",
+      "sessionDate": "2026-12-11"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 84623.56,
+      "previousClose": 83839.77094,
+      "change": 783.78906,
+      "percentChange": 0.9348654,
+      "direction": "up",
+      "sessionDate": "2026-12-11"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "publishedAt": "2026-12-11T08:57:01.000Z",
+      "summary": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
+      "thumbnailUrl": "https://openface.co/og-card.png?v=3"
+    },
+    {
+      "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "publishedAt": "2026-12-11T17:03:34.000Z",
+      "summary": "I rate my NGINX skills as basic. I've done the normal things: web serving, reverse proxy and a few upstreams, some TLS. If something went sideways, I'd be learning the ins and outs on the fly. That's great if you want to learn that, but I'm much more interested in evaluating architectures and building systems [&hellip;]",
+      "thumbnailUrl": "https://nginxblog-8de1046ff5a84f2c-endpoint.azureedge.net/blobnginxbloga72cde487e/wp-content/uploads/2026/11/agent-kubernetes-cluster-byline-bottom-wordpress.png"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "publishedAt": "2026-12-11T05:00:21.000Z",
+      "summary": "A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era.",
+      "thumbnailUrl": "https://trustmebrocertificateauthority.com/doc/cs/security/is-your-son-an-open-source-ai-hacker-reginald.png"
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "publishedAt": "2026-12-11T14:57:28.000Z",
+      "summary": "Today Earendil is excited to move Radius out of alpha and launch Radius memberships.",
+      "thumbnailUrl": "https://earendil.com/static/og/posts/radius.png"
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "publishedAt": "2026-12-10T11:40:19.000Z",
+      "summary": "reuters.com: DeepSeek weighs $250B IPO, filing by February."
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "publishedAt": "2026-12-11T16:36:22.000Z",
+      "summary": "Claude suspected I was removing DRM from my Kindle books (which I own), so it peeked into my Downloads folder (without my permission) and then shut itself down.",
+      "thumbnailUrl": "https://pbs.twimg.com/profile_images/2131138600959881216/TXTODMYE_400x400.jpg"
+    },
+    {
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+      "publishedAt": "2026-12-11T15:49:40.000Z",
+      "summary": "blog.cryptographyengineering.com: Stop the STOP CSAM Act."
+    },
+    {
+      "title": "UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material",
+      "url": "https://www.hpcwire.com/off-the-wire/uchicago-and-northwestern-build-molecular-qubits-on-the-surface-of-a-2d-material/",
+      "publishedAt": "2026-12-11T15:56:55.000Z",
+      "summary": "hpcwire.com: UChicago and Northwestern Build Molecular Qubits on the Surface of a 2D Material."
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "publishedAt": "2026-12-11T13:13:34.000Z",
+      "summary": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse.",
+      "thumbnailUrl": "https://cryptography-letter.ai/social-card.png"
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "publishedAt": "2026-12-11T08:17:03.000Z",
+      "summary": "Black Hat Europe 2026: Hacking the border control and immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana.",
+      "thumbnailUrl": "https://eaton-works.com/promo_gfx/god-mode-at-the-border.png"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Koyal TTS by Plivo",
+      "tagline": "TTS for voice agents native in 14+ languages all",
+      "url": "https://www.producthunt.com/products/plivo",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T09:40:51-08:00"
+    },
+    {
+      "name": "TouchBar Layers",
+      "tagline": "Your Claude and Codex limits, live on the Touch Bar",
+      "url": "https://www.producthunt.com/products/touchbar-layers",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T09:41:18-08:00"
+    },
+    {
+      "name": "Exa 3.1",
+      "tagline": "Faster search for AI agents, with a bigger structured index",
+      "url": "https://www.producthunt.com/products/exa-ai",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T09:41:23-08:00"
+    },
+    {
+      "name": "Claude Explore",
+      "tagline": "Find, remix, and share what people make with Claude",
+      "url": "https://www.producthunt.com/products/claude-explore",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T09:39:37-08:00"
+    },
+    {
+      "name": "frugl",
+      "tagline": "Fine-tune a 1B LLM on your machine. No cloud GPU.",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-11T09:41:17-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: U.K. investigates alleged breach of public figures’ passport data (A cybersecurity researcher claimed he accessed passport details of Prince Harry and Meghan, OpenAI chief Sam Altman, Microsoft co-founder Bill Gates and others); Pope calls on clerics to go beyond legal obligations to report abuse (A recent Vatican report noted that survivors “regularly raised accounts of manipulation and gaslighting as part of cover-up efforts\" by church authorities); and For Israel’s new prime minister, the challenge is just beginning (To win back overseas support, Gadi Eisenkot will have to show progress toward peace in the West Bank, Gaza and Iran — steps likely to draw an outcry from Benjamin Netanyahu and his conservative base).",
+        "Markets leaned lower, with 4 of 7 tracked indexes down; Nikkei 225 down 3.76% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: OpenFace – A permanent archive for open-source AI models (Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy...); I asked my agent for a Kubernetes cluster. It built me Buubernetes (I rate my NGINX skills as basic. I've done the normal things: web serving, reverse proxy and a few upstreams, some TLS. If something went...); and Is your son an open source AI hacker? (A fictional satirical homage to Adequacy.org’s 2001 article, reimagined for the open-weight AI era).",
+        "Product Hunt features Koyal TTS by Plivo (TTS for voice agents native in 14+ languages all), TouchBar Layers (Your Claude and Codex limits, live on the Touch Bar), and Exa 3.1 (Faster search for AI agents, with a bigger structured index)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-11T17:42:28.853Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-11",
+    "warnings": []
+  }
+}
