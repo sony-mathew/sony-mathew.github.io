@@ -1,0 +1,510 @@
+{
+  "headlines": [
+    {
+      "title": "‘Holidays’ declared in Iran amount to public-sector shutdown under U.S. pressure",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 15:35:44 +0000",
+      "summary": "The Trump administration says the closures show its pressure campaign is working. Iran says it is preparing to hold fast and weather a tough winter.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,600",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 15:04:50 +0000",
+      "summary": "The cause is still under investigation, but authorities said nothing was being ruled out, including sabotage.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/major-irregularities-were-found-taylor-farms-plant-linked-cyclospora-outbreak/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 10:00:00 +0000",
+      "summary": "Mexican records obtained by The Post shed light on sanitation conditions at the Taylor Farms facility that allegedly processed lettuce implicated in the U.S. outbreak.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "U.K. investigates alleged breach of public figures’ passport data",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 20:59:56 +0000",
+      "summary": "A cybersecurity researcher claimed he accessed passport details of Prince Harry and Meghan, OpenAI chief Sam Altman, Microsoft co-founder Bill Gates and others.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Russia agrees to holiday ceasefire in Ukraine after Trump-Putin call",
+      "url": "https://www.washingtonpost.com/world/2026/12/11/russia-agrees-holiday-ceasefire-ukraine-after-trump-putin-call/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 11 Dec 2026 20:43:54 +0000",
+      "summary": "Ukrainian President Volodymyr Zelensky confirmed a temporary ceasefire and a prisoner exchange after his own call with President Donald Trump on Friday.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Four killed in ‘suicide drone’ attack on coastguard HQ in Yemen’s Aden",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-12",
+      "summary": "Local authorities report 4 deaths after what the army said was a Houthi 'suicide drone' attack on coastguard HQ in Aden.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-11T014155Z_920576559_RC2JVMALG6M4_RTRMADP_3_IRAN-CRISIS-YEMEN-MOCHA-1786800659.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Eleven killed, near 1,800 injured as blasts rock Serbia explosives factory",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-12",
+      "summary": "Emergency services race to treat the wounded as residents evacuate town near Belgrade.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1d3227-1797075495.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+      "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-12",
+      "summary": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1d4d0d69-1797082381.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Tunisians rally in four regions for jobs, freedom and dialogue",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tunisians-rally-in-four-regions-for-jobs-freedom-and-dialogue",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-12",
+      "summary": "Protesters rally against incumbent government, demanding jobs and an end to the targeting of government critics.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1d358653fb7-1797076358.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Belgian government collapses as king accepts prime minister’s resignation",
+      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-12",
+      "summary": "King Philippe faces renewed political crisis as Bart De Wever quits after government fails to break budget deadlock.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2025/10/AFP__20251002__77HB26M__v1__HighRes__DenmarkEuPoliticsDiplomacyEpc-1760063033.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 12 Dec 2026 09:05:15 -0500",
+      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg"
+    },
+    {
+      "title": "Perspective: Let the woman have her lobster salad!",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 12 Dec 2026 08:00:00 -0500",
+      "summary": "Fashion designer and socialite Nicky Hilton Rothschild complained that her daughter's former nanny once requested a pricey lobster salad from a restaurant, and social media pinched back.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2484+0+0/resize/3500x2484!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F49%2Fbf4768b3460fb6a2f46c105e37aa%2Fap26337195765008.jpg"
+    },
+    {
+      "title": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 12 Dec 2026 07:40:44 -0500",
+      "summary": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Data centers are eyesores. Better design could help more than just their looks",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 12 Dec 2026 07:00:00 -0500",
+      "summary": "From bright blue walls in Virginia to barn-inspired siding in Ohio, developers are trying to make massive data centers more attractive. But experts and neighbors say good design must go beyond cosmetics.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x6144+0+0/resize/8192x6144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2F31%2F3bc53afb48988cccefb1b91bdae2%2Fdji-20250707112616-0343-d.jpg"
+    },
+    {
+      "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sat, 12 Dec 2026 05:00:00 -0500",
+      "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3500x2625+0+0/resize/3500x2625!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F11%2F69%2Ff2f5aac246048f02c003aa6446b8%2F20261117-ai-chatbots-eating-disorders-9.jpg"
+    },
+    {
+      "title": "Eisenkot sworn in as Israeli prime minister after winning vote in parliament",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b0abbe4b03ebf851a17ff.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JERUSALEM - Former military chief Gadi Eisenkot was sworn in as Israel's prime minister on Thursday after his government won a 58-50 confidence vote in parliament, ending Benjamin Netanyahu's latest term in office with support from Arab lawmakers outside the coalition.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b3cbce4b03ebf74655a54.png"
+    },
+    {
+      "title": "Ties with Beijing underscored in Putin's remarks",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b38dde4b03ebf851a1864.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "MOSCOW — Russian President Vladimir Putin said that relations with China were among key priorities of Russia's foreign policy, as he held his annual year-end news conference on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b38dde4b03ebf746559e1.png"
+    },
+    {
+      "title": "China to help tackle global water scarcity",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4f29e4b03ebf851a18bc.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "China's approach to water management drew broad recognition at the 2026 United Nations Water Conference in Abu Dhabi, capital of the United Arab Emirates, this week, with Beijing voicing readiness to help turn global pledges into action on a crisis affecting billions of people.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4f29e4b03ebf74655b2c.jpeg"
+    },
+    {
+      "title": "EU trade shift to weaken its own strength",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b56fde4b03ebf851a190f.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "The European Union's newly unveiled trade defense measures point to a worrying trend toward pan-securitization and politicization of trade policy, threatening the group's competitiveness and further fragmenting the global economy, experts say.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b56fde4b03ebf74655bb6.jpeg"
+    },
+    {
+      "title": "South Sudan hunger crisis to hit over half population in 2027: UN report",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e76e4b03ebf851a18ad.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JUBA - About 8.7 million people in South Sudan, representing 58 percent of the population, are projected to face crisis-level food insecurity or worse during the April-July 2027 lean season, according to a United Nations-backed report released on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4e75e4b03ebf74655aef.jpeg"
+    },
+    {
+      "title": "Social media visibility should not become career ambition, says CJI Surya Kant",
+      "url": "https://www.thehindu.com/news/national/social-media-visibility-should-not-become-career-ambition-says-cji-surya-kant/article71807452.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T10:26:19.000Z",
+      "summary": "CJI Surya Kant warns against career goals driven by social media visibility, urging hard work and credibility over popularity.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/q5aa8a/article71807457.ece/alternates/LANDSCAPE_1200/PTI12_07_2026_000293B.jpg"
+    },
+    {
+      "title": "India and Canada share dream and way forward: Modi in Toronto",
+      "url": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T02:44:32.000Z",
+      "summary": "PM Modi hails India-Canada ties’ momentum in Toronto rally, praising Carney amid global uncertainty and highlighting India’s 2047 goals and achievements.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/i75bjw/article71806788.ece/alternates/LANDSCAPE_1200/2026-12-12T022000Z_1016662174_RC206PA0TDJK_RTRMADP_3_CANADA-INDIA.JPG"
+    },
+    {
+      "title": "ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket",
+      "url": "https://www.thehindu.com/news/national/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-crore-drug-racket/article71806787.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T02:56:40.000Z",
+      "summary": "ED arrests Punjab radiologist Dr. Amit Bansal over alleged ₹417 crore BNX drug racket via 22 rehab centers, money laundering, forged records, and licensing fraud.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/s277nx/article71806799.ece/alternates/LANDSCAPE_1200/iStock-1194237314.jpg"
+    },
+    {
+      "title": "‘Had Abdul Ghaffar Khan in mind’: Rajendra Gautam issues fresh apology on Jinnah remark",
+      "url": "https://www.thehindu.com/news/national/had-abdul-ghaffar-khan-in-mind-rajendra-gautam-issues-fresh-apology-on-jinnah-remark/article71807601.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T11:29:38.000Z",
+      "summary": "Rajendra Pal Gautam apologizes for naming Jinnah; says he intended Khan Abdul Ghaffar Khan, clarifies Congress opposes Partition politics.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/3pirpd/article71807630.ece/alternates/LANDSCAPE_1200/PTI12_11_2026_000362B.jpg"
+    },
+    {
+      "title": "Delhi tops road accident deaths among cities with over 1 million population in 2025",
+      "url": "https://www.thehindu.com/news/national/delhi-tops-road-accident-deaths-among-cities-with-over-1-million-population-in-2025/article71807429.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T11:08:29.000Z",
+      "summary": "Delhi tops 50 cities for road accidents and deaths in 2025, with Bengaluru close behind, per MoRTH data.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/7p6x97/article71807577.ece/alternates/LANDSCAPE_1200/iStock-1351414373.jpg"
+    },
+    {
+      "title": "Belgian government collapses, Premier De Wever quits amid budget spat",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOU0zTVBhRFMyajNFSl9SbDRSNjNWMjlaR0JVVF9ES3F2b0h5b2ozbk9RaWFqbFU4eG9XU1lfRzVMeHFhUzFxWEdSSVpKRm1xR0sweVpyVy1odlpqbjVJcUdlWXZKNk9admpzcUdhSXNrbmZ2YUZ6dHhJeFliVkY1eFduek1Lby0zbmstT0xwSlRnUlhKNjFyVUVvaDkxRVZGdmQ2eQ?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 14:48:37 GMT",
+      "summary": "Reuters: Belgian government collapses, Premier De Wever quits amid budget spat.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 15:18:36 GMT",
+      "summary": "Reuters: Trump to host Xi for dinner at end of G20 summit.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "World's oldest recorded person dies at 117",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 11:14:14 GMT",
+      "summary": "Reuters: World's oldest recorded person dies at 117.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Louisiana runoffs to settle final balance in US House",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 12:05:09 GMT",
+      "summary": "Reuters: Louisiana runoffs to settle final balance in US House.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMll2MWJrRUU5RTdaSjVsdUdjdzJiZU0xSmhXTGNLamNYdTZEUDBtZ0gzd2M0TWhqczlULWhVdXEyLWFHMjJGUmYzbXhwSzk5LWcyTHR2SjBHYWpKVFhTUS1YUkFlTmsxZGJWeFF0ejVaSmRrTXI2STlHS1hOZjNvT0ZhaXo3cVJRWFpjRGFTSk5ESXpKU2pBUkhIRVh4Y1VzM3FqQldOZ2RhN192NC1LbHlwb0p3YkNfU3dsVzJFaW5ocm10?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 12:31:14 GMT",
+      "summary": "Reuters: Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well..",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7066.17,
+      "previousClose": 7046.569902,
+      "change": 19.600098,
+      "percentChange": 0.27815092,
+      "direction": "up",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 23587.96,
+      "previousClose": 23334.29984,
+      "change": 253.66016,
+      "percentChange": 1.0870699,
+      "direction": "up",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1854.45,
+      "previousClose": 1867.670093,
+      "change": -13.220093,
+      "percentChange": -0.7078388,
+      "direction": "down",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22227.41,
+      "previousClose": 22424.40023,
+      "change": -196.99023,
+      "percentChange": -0.8784638,
+      "direction": "down",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 57564.61,
+      "previousClose": 59814.0006,
+      "change": -2249.3906,
+      "percentChange": -3.7606423,
+      "direction": "down",
+      "sessionDate": "2026-12-12"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 84605.19,
+      "previousClose": 84512.5025,
+      "change": 92.6875,
+      "percentChange": 0.10967313,
+      "direction": "up",
+      "sessionDate": "2026-12-12"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "publishedAt": "2026-12-12T10:14:16.000Z",
+      "summary": "Some Apple Store employees allegedly signed customers up for auto-renewing subscription trials without informed consent, MacRumors reported in November 2026.",
+      "thumbnailUrl": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "publishedAt": "2026-12-12T06:09:21.000Z",
+      "summary": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+      "thumbnailUrl": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "publishedAt": "2026-12-11T18:57:48.000Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "thumbnailUrl": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "publishedAt": "2026-12-12T14:46:13.000Z",
+      "summary": "A PowerPC-based Mac emulator for Apple Silicon processors. It supports Mac OS 9 and X without any modifications: PowerPC code is converted to ARM64 and executed on Mac cores managed by Hypervisor.f...",
+      "thumbnailUrl": "https://repository-images.githubusercontent.com/1425445320/740f7a14-ac63-4917-9e36-eeca04434f45"
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "publishedAt": "2026-12-12T10:35:10.000Z",
+      "summary": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...",
+      "thumbnailUrl": "https://opengraph.githubassets.com/fca640fb252cb52655de744a6157e6552a79a1704802c4c86487b5d19d16a41c/plainprince/pwb"
+    },
+    {
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "publishedAt": "2026-12-11T14:46:17.000Z",
+      "summary": "When I was writing games for the Macintosh in the 1990s, a book came out called Build Your Own Flight Sim In C++ . The book was written to sort of hold your hand and walk you through developing a game engine that would ultimately lead to a fully-functional flight simulator. It was intended for a DOS game developer, and I was, as I say, a Mac programmer. It was also implemented in C++ which was a language (variant) that I was not familiar with.",
+      "thumbnailUrl": "https://engineersneedart.com/blog/phosphor/flight-sim_book.jpeg"
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "publishedAt": "2026-12-12T05:16:54.000Z",
+      "summary": "The TRACE Act H.R.11301 full text is a proposed bill to require individuals and companies that host model weights developed by a &ldquo;foreign entity of concern\" China, Russia, North Korea, and Iran. and that include more parameters than an annually determined number of parameters This seems woefully underspecified. Nowhere in the bill are guidelines on what this number should be based on. to record who uploaded and downloaded the model for up to 2 years after the user&rsquo;s &ldquo;account&rdquo; was last accessed. It also requires a record of people who upload or download certain agent loops and harnesses developed in one the designated countries.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Where We Live, and Where We Don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "publishedAt": "2026-12-12T15:10:30.000Z",
+      "summary": "People live on 16% of the world’s land. A 3D globe of where we live and why the rest is empty.",
+      "thumbnailUrl": "https://wherewelive.bogachev.fr/og.png"
+    },
+    {
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "publishedAt": "2026-12-12T01:09:04.000Z",
+      "summary": "Inside the boring-by-design U.S. fact-checking machine.",
+      "thumbnailUrl": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "publishedAt": "2026-12-11T23:10:41.000Z",
+      "summary": "Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX...",
+      "thumbnailUrl": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Weaver",
+      "tagline": "Your proactive AI agent for email and message",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-12T08:31:01-08:00"
+    },
+    {
+      "name": "Plooi",
+      "tagline": "SFTP, SSH, SQL, sync & backups for every server you manage",
+      "url": "https://www.producthunt.com/products/plooi",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-12T08:06:30-08:00"
+    },
+    {
+      "name": "Floodlight",
+      "tagline": "Free, on-device photo and video search",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-12T07:12:29-08:00"
+    },
+    {
+      "name": "SoloRiff",
+      "tagline": "AI sales agent: finds customers, runs demos, closes deals",
+      "url": "https://www.producthunt.com/products/soloriff",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-12T08:31:10-08:00"
+    },
+    {
+      "name": "KanaSensei",
+      "tagline": "Learn hiragana, katakana and JLPT kanji",
+      "url": "https://www.producthunt.com/products/kanasensei",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-12T08:08:17-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: ‘Holidays’ declared in Iran amount to public-sector shutdown under U.S. pressure (The Trump administration says the closures show its pressure campaign is working. Iran says it is preparing to hold fast and weather a tough winter); Blast at explosives factory in Serbia kills at least 11, injures more than 1,600 (The cause is still under investigation, but authorities said nothing was being ruled out, including sabotage); and Health officials found ‘major’ irregularities at plant linked to cyclospora outbreak (Mexican records obtained by The Post shed light on sanitation conditions at the Taylor Farms facility that allegedly processed lettuce implicated in the U.S. outbreak).",
+        "Markets leaned lower, with 4 of 7 tracked indexes down; Nikkei 225 down 3.76% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent (Some Apple Store employees allegedly signed customers up for auto-renewing subscription trials without informed consent, MacRumors...); Search smuggling: AI rigs its research to prove its point (When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it); and GPT-6.3 Astra (We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work).",
+        "Product Hunt features Weaver (Your proactive AI agent for email and message), Plooi (SFTP, SSH, SQL, sync & backups for every server you manage), and Floodlight (Free, on-device photo and video search)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-12T16:34:19.476Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-12",
+    "warnings": []
+  }
+}
