@@ -1,0 +1,509 @@
+{
+  "headlines": [
+    {
+      "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 15:00:00 +0000",
+      "summary": "Canada’s Mark Carney said the agreement also aims to more than double trade between the two by 2030 as their relations thaw amid the United States’ global trade war.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Countries build new spy agencies amid threats from Russia, doubts about U.S.",
+      "url": "https://www.washingtonpost.com/world/2026/12/13/spying-is-growth-industry-nations-face-threats-russia-doubts-about-us/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 07:00:00 +0000",
+      "summary": "Sweden, Canada and Japan are among those building new intelligence agencies, driven by alarm over Russian aggression. Others, like Germany, are adding capabilities.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 23:15:00 +0000",
+      "summary": "Ukraine's president disputed a claim that he was “ungrateful” for U.S. aid in the war and urged President Donald Trump to visit his country.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 22:16:07 +0000",
+      "summary": "The cause of the blast is under investigation, but authorities said nothing was being ruled out, including sabotage.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Rallies worldwide honor Jacky Liang, Chinese chef who was killed on N.Y. subway",
+      "url": "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Sat, 12 Dec 2026 21:45:00 +0000",
+      "summary": "The protests and marches on what has been declared “National Jacky Liang Day” spanned from coast to coast, as well as in Europe and Asia.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Iran says more tankers hit mines in Hormuz; Houthi drone downed near Riyadh",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-13",
+      "summary": "Fighting rages in Yemen with two people killed in Houthi-held Hodeidah and four killed in government-held Aden.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261121__D89A3MJ__v3__HighRes__TopshotWarIranUsIsraelOmanEnvironmentSwim-1-1-1796118555.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Serbia mourns as factory explosions death toll rises to 13",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-13",
+      "summary": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T141613Z_87152619_RC276PA2HNXM_RTRMADP_3_SERBIA-BLAST-1797164930.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-13",
+      "summary": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b013c0851-1795243016.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+      "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-13",
+      "summary": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1e78563e8f-1797158998.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Nigerian presidential candidate survives assassination attempt, party says",
+      "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-13",
+      "summary": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1e5d0e3d8e8-1797152014.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sun, 13 Dec 2026 07:45:12 -0500",
+      "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1708x1470+0+0/resize/1708x1470!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F75%2F12d29bca4d4a8cfa66463bad0917%2Fimg-8546-1.jpg"
+    },
+    {
+      "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sun, 13 Dec 2026 07:04:23 -0500",
+      "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg"
+    },
+    {
+      "title": "Protest against Israel's new government leads to arrests",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sun, 13 Dec 2026 06:52:27 -0500",
+      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6627x4418+0+0/resize/6627x4418!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F26%2F72b73fda4a80a501f7ed25205ddc%2Fap26346754469246.jpg"
+    },
+    {
+      "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x2252+0+0/resize/3000x2252!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F10%2F317b447244dc807b41dd57dd8691%2F20261119-afghanwheelchairbasketball-cl-58.jpg"
+    },
+    {
+      "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
+      "url": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Sun, 13 Dec 2026 05:00:00 -0500",
+      "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can guess the name.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3800x2535+0+0/resize/3800x2535!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2F18%2F88d7c1d5497094a196e4f4564708%2Fkerala-nuns-16.jpg"
+    },
+    {
+      "title": "Eisenkot sworn in as Israeli prime minister after winning vote in parliament",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b0abbe4b03ebf851a17ff.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JERUSALEM - Former military chief Gadi Eisenkot was sworn in as Israel's prime minister on Thursday after his government won a 58-50 confidence vote in parliament, ending Benjamin Netanyahu's latest term in office with support from Arab lawmakers outside the coalition.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b3cbce4b03ebf74655a54.png"
+    },
+    {
+      "title": "Ties with Beijing underscored in Putin's remarks",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b38dde4b03ebf851a1864.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "MOSCOW — Russian President Vladimir Putin said that relations with China were among key priorities of Russia's foreign policy, as he held his annual year-end news conference on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b38dde4b03ebf746559e1.png"
+    },
+    {
+      "title": "China to help tackle global water scarcity",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4f29e4b03ebf851a18bc.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "China's approach to water management drew broad recognition at the 2026 United Nations Water Conference in Abu Dhabi, capital of the United Arab Emirates, this week, with Beijing voicing readiness to help turn global pledges into action on a crisis affecting billions of people.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4f29e4b03ebf74655b2c.jpeg"
+    },
+    {
+      "title": "EU trade shift to weaken its own strength",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b56fde4b03ebf851a190f.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "The European Union's newly unveiled trade defense measures point to a worrying trend toward pan-securitization and politicization of trade policy, threatening the group's competitiveness and further fragmenting the global economy, experts say.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b56fde4b03ebf74655bb6.jpeg"
+    },
+    {
+      "title": "South Sudan hunger crisis to hit over half population in 2027: UN report",
+      "url": "https://www.chinadaily.com.cn/a/202612/11/WS6b1b4e76e4b03ebf851a18ad.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-11",
+      "summary": "JUBA - About 8.7 million people in South Sudan, representing 58 percent of the population, are projected to face crisis-level food insecurity or worse during the April-July 2027 lean season, according to a United Nations-backed report released on Thursday.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/11/6b1b4e75e4b03ebf74655aef.jpeg"
+    },
+    {
+      "title": "Gujarat gurdwara row: Mann meets Punjab Guv, seeks punishment in 'sacrilege' incident",
+      "url": "https://www.thehindu.com/news/national/gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-in-sacrilege-incident/article71810196.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-13T07:32:00.000Z",
+      "summary": "Punjab CM Mann seeks action on Gujarat gurdwara demolition sacrilege, meets Governor, urges Home Ministry intervention and SGPC accountability.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/c7qqu8/article71810223.ece/alternates/LANDSCAPE_1200/20261130476L.jpg"
+    },
+    {
+      "title": "Sri Lankan President Dissanayake to be chief guest at Republic Day 2027",
+      "url": "https://www.thehindu.com/news/national/sri-lankan-president-dissanayake-to-be-chief-guest-at-republic-day-2027/article71809997.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-13T04:49:57.000Z",
+      "summary": "India invites Sri Lankan President Anura Kumara Dissanayake as Republic Day 2027 chief guest, marking a regional first and strengthening ties.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/3gahf8/article71810019.ece/alternates/LANDSCAPE_1200/PTI02_20_2026_000192B.jpg"
+    },
+    {
+      "title": "Modi, Carney announce India-Canada trade deal and a new era in ties",
+      "url": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-12T21:55:00.000Z",
+      "summary": "Modi-Carney meet in Canada as bilateral CEPA trade pact and expanded energy, defence, and security cooperation take center stage.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/qx8jez/article71809013.ece/alternates/LANDSCAPE_1200/2026-12-12T225738Z_1991879286_RC2L6PAMLMHN_RTRMADP_3_CANADA-INDIA.JPG"
+    },
+    {
+      "title": "Sanjay Kumar Jha is new JD(U) national president; Nishant Kumar likely to get bigger role after January 14",
+      "url": "https://www.thehindu.com/news/national/bihar/sanjay-kumar-jha-is-new-jdu-national-president-nishant-kumar-likely-to-get-bigger-role-after-january-14/article71810623.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-13T11:40:35.000Z",
+      "summary": "Sanjay Kumar Jha was named JD(U) national president, with Nitish Kumar proposing his name and Nishant Kumar likely to get a bigger role.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/lnq2n6/article71810613.ece/alternates/LANDSCAPE_1200/20261211199L.jpg"
+    },
+    {
+      "title": "Jammu and Kashmir Assembly has no role in Delimitation Act: Speaker",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-assembly-has-no-role-in-delimitation-act-speaker/article71810462.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-13T11:24:00.000Z",
+      "summary": "J&K Speaker says the Assembly has no role in Delimitation Act due to UT status, with constitutional amendments requiring Parliament and states.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/m1vtba/article71810578.ece/alternates/LANDSCAPE_1200/50-ASSEMBLY-SGR-30-09-2026.JPG"
+    },
+    {
+      "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 14:24:07 GMT",
+      "summary": "Reuters: Netanyahu says 'We've only just begun' after protest ends in violence.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 13:17:24 GMT",
+      "summary": "Reuters: Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Explainer: What to expect from this week's G20 summit",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 14:46:58 GMT",
+      "summary": "Reuters: Explainer: What to expect from this week's G20 summit.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 14:20:45 GMT",
+      "summary": "Reuters: Death toll from Serbian blasts rises to 13, government seeks cause.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Separatist Moldovan region voting for new leader",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2tfVWJ2X2ZzSzhheGduUm50UHNkWExjR0l5YjRJbWhZUjRyWmVKV3hPa2l6Yl9yNGE5dUoxZHV3UUxKOGprTk9DZmxkcUxKeE9heWE2T19XcjlSY0s0VlU3WGdSaFNvSC1WNkQ5T25IU3Y0UWZRMy1tRkYwdWpoVjd0Q2YzWmoyeW5qNGJMZw?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Sun, 13 Dec 2026 09:52:56 GMT",
+      "summary": "Reuters: Separatist Moldovan region voting for new leader.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7066.17,
+      "previousClose": 7046.569902,
+      "change": 19.600098,
+      "percentChange": 0.27815092,
+      "direction": "up",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 23587.96,
+      "previousClose": 23334.29984,
+      "change": 253.66016,
+      "percentChange": 1.0870699,
+      "direction": "up",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1854.45,
+      "previousClose": 1867.670093,
+      "change": -13.220093,
+      "percentChange": -0.7078388,
+      "direction": "down",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22227.41,
+      "previousClose": 22424.40023,
+      "change": -196.99023,
+      "percentChange": -0.8784638,
+      "direction": "down",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 57564.61,
+      "previousClose": 59814.0006,
+      "change": -2249.3906,
+      "percentChange": -3.7606423,
+      "direction": "down",
+      "sessionDate": "2026-12-13"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 84605.19,
+      "previousClose": 84512.5025,
+      "change": 92.6875,
+      "percentChange": 0.10967313,
+      "direction": "up",
+      "sessionDate": "2026-12-13"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Apple's password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "publishedAt": "2026-12-13T12:37:27.000Z",
+      "summary": "iforgot.apple.com: Apple's password reset is offline with error 503.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "publishedAt": "2026-12-13T14:14:38.000Z",
+      "summary": "I wired an old Echo Dot to Codex for voice-driven development. With Python, OpenStreetMap, Blender and Three.js, I built a 144 km² browser game of my hometown.",
+      "thumbnailUrl": "https://quesma.com/_astro/kudowa-in-play-poster.CXQd94OF.jpg"
+    },
+    {
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "publishedAt": "2026-12-13T14:28:14.000Z",
+      "summary": "Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up to speed fast and feel …",
+      "thumbnailUrl": "https://david.alvarezrosa.com/images/home-illustration.png"
+    },
+    {
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "publishedAt": "2026-12-13T11:30:43.000Z",
+      "summary": "Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-s...",
+      "thumbnailUrl": "https://www.kaust.edu.sa/images/kaustlibraries/publishingimages/news/2026/cooling-textile-hero-image.tmb-th1200x600.png?Culture=en&sfvrsn=5f75bb42_1"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "publishedAt": "2026-12-13T10:33:27.000Z",
+      "summary": "It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)",
+      "thumbnailUrl": "https://www.adriankrebs.ch/_astro/white-christmas.BmtXx9jv.png"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "summary": "A static analyzer built into Clang that checks C and C++ for memory safety at compile time.",
+      "thumbnailUrl": "https://safe-c-project.github.io/docs/assets/logo-c.svg"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "summary": "While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought the odds of additional sloppiness and/or fraud would be quite",
+      "thumbnailUrl": "https://science.caseyhandmer.com/alzheimers/media/c9d02a8a-6ac9.png"
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "summary": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Periodic Table of Endangered Elements",
+      "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+      "publishedAt": "2026-12-11T21:26:20.000Z",
+      "summary": "acs.org: Periodic Table of Endangered Elements."
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "publishedAt": "2026-12-12T18:11:14.000Z",
+      "summary": "Contribute to openai/math development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/fc2319e27b21bc993f83b2c727aa5b8639ea71789de6e4a018101c14a5317afb/openai/math"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Trash Day",
+      "tagline": "Weekly trash pickup for your Mac",
+      "url": "https://www.producthunt.com/products/trash-day-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-13T07:28:25-08:00"
+    },
+    {
+      "name": "yPrompt",
+      "tagline": "Read your script right next to the camera",
+      "url": "https://www.producthunt.com/products/yprompt",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-13T07:20:01-08:00"
+    },
+    {
+      "name": "SoftSync",
+      "tagline": "The all-in-one AI CRM for growth",
+      "url": "https://www.producthunt.com/products/softsync",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-13T07:32:58-08:00"
+    },
+    {
+      "name": "Sitepeel",
+      "tagline": "Copy any website's design, fonts, colors and assets",
+      "url": "https://www.producthunt.com/products/sitepeel",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-13T07:33:08-08:00"
+    },
+    {
+      "name": "LockView",
+      "tagline": "Watch videos, browse the web and share apps on a locked Mac",
+      "url": "https://www.producthunt.com/products/lockview",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-13T07:09:42-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: Canada and India reach trade deal to eliminate almost all tariffs (Canada’s Mark Carney said the agreement also aims to more than double trade between the two by 2030 as their relations thaw amid the United States’ global trade war); Countries build new spy agencies amid threats from Russia, doubts about U.S. (Sweden, Canada and Japan are among those building new intelligence agencies, driven by alarm over Russian aggression. Others, like Germany, are adding capabilities); and Zelensky addresses relationship with Trump amid tensions over war with Russia (Ukraine's president disputed a claim that he was “ungrateful” for U.S. aid in the war and urged President Donald Trump to visit his country).",
+        "Markets leaned lower, with 4 of 7 tracked indexes down; Nikkei 225 down 3.76% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Apple's password reset is offline with error 503 (iforgot.apple.com: Apple's password reset is offline with error 503); I turned my hometown into a 144 km² open world by talking to an old Echo Dot (I wired an old Echo Dot to Codex for voice-driven development. With Python, OpenStreetMap, Blender and Three.js, I built a 144 km² browser...); and First Steps on a New Server (Over the last decade I’ve been playing with dozens of servers from multiple providers. These are the steps I’ve been perfecting to get up...).",
+        "Product Hunt features Trash Day (Weekly trash pickup for your Mac), yPrompt (Read your script right next to the camera), and SoftSync (The all-in-one AI CRM for growth)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-13T15:36:12.357Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-13",
+    "warnings": []
+  }
+}
