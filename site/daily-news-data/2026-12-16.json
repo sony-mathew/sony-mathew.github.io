@@ -1,0 +1,510 @@
+{
+  "headlines": [
+    {
+      "title": "Witkoff, Kushner demur when asked whether Russia illegally invaded Ukraine",
+      "url": "https://www.washingtonpost.com/politics/2026/12/15/witkoff-kushner-demur-when-asked-whether-russia-illegally-invaded-ukraine/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 20:03:45 +0000",
+      "summary": "The two top U.S. negotiators repeatedly declined to weigh in after Putin denied Russia’s invasion at the G-20 summit.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Australian party leader criticized for giving Guinness to a reindeer",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/australian-party-leader-criticized-giving-guinness-reindeer/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 18:15:00 +0000",
+      "summary": "Animal rights groups called Sen. Pauline Hanson’s action “irresponsible” and “disappointing.”",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "140 dead turtles have washed ashore in the Philippines, and nobody knows why",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/140-dead-turtles-have-washed-ashore-philippines-nobody-knows-why/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 15:20:00 +0000",
+      "summary": "There is no scientifically established explanation for the deaths, authorities say, but possible causes include fishing nets, disease or pollution.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "This country is the deadliest in the world after Ukraine",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/nigeria-has-most-conflict-deaths-world-after-ukraine-says-report/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 13:15:00 +0000",
+      "summary": "More than 15,400 people were killed in Nigeria in the year to November amid expanding jihadist activity and armed banditry, according to a new report.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "Military buildup edges toward Hiroshima, Japan’s living monument to peace",
+      "url": "https://www.washingtonpost.com/world/2026/12/15/planned-military-base-near-hiroshima-city-peace-has-some-uneasy/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 10:00:00 +0000",
+      "summary": "The traumas of one century and ambitions of another are colliding as Japan’s ultraconservative government strains against its pacificist constitution.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.washingtonpost.com&sz=128"
+    },
+    {
+      "title": "IRGC accuses US of pressuring ship owners to risk transiting Hormuz",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-15",
+      "summary": "Iran's armed forces say eight tankers hit naval mines in the Strait of Hormuz over past day.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26342427100972-1-1796736016.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-15",
+      "summary": "The US president is seeking $10bn in damages over a documentary about the January 6, 2021 attack on the US Capitol.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b217d44b39e-1797356868.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-15",
+      "summary": "The fighter jets will be 'delivered quickly', says US President Trump.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261215__E2JF2T3__v4__HighRes__TopshotUsPoliticsDiplomacyG20-1-1797354682.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "US House Democrats lay out plan to renew Epstein investigation next year",
+      "url": "https://www.aljazeera.com/news/2026/12/15/us-house-democrats-lay-out-plan-to-renew-epstein-investigation-next-year",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-15",
+      "summary": "The 'roadmap' outlines how Congress might obtain and release roughly 2.5 million pages of unreleased Epstein files.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T165939Z_1143447196_RC2RZOA64TWH_RTRMADP_3_USA-CONGRESS-EPSTEIN-1797358490.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Russia and Ukraine conduct largest prisoner swap of war",
+      "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-15",
+      "summary": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b21604f84555-1797349455.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Saddam Hussein's interrogator reveals intimate details about the fallen dictator",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Tue, 15 Dec 2026 14:10:20 -0500",
+      "summary": "FBI agent George Piro spent six months in Iraq with Saddam. His memoir paints a portrait of a complicated man who wrote poetry and was afraid of flying — and also committed crimes against humanity.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1406+0+130/resize/2500x1406!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F57%2F6c%2F870ef171411b812ffe4f34b0661b%2Fgettyimages-1801849818.jpg"
+    },
+    {
+      "title": "Trump puts himself at the center of G20 in Miami",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Tue, 15 Dec 2026 12:01:00 -0500",
+      "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg"
+    },
+    {
+      "title": "A politician said Jesus' family would be arrested by ICE. A fierce debate ensued",
+      "url": "https://www.npr.org/2026/12/15/nx-s1-6079848/a-politician-said-jesus-family-would-be-arrested-by-ice-a-fierce-debate-ensued",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Tue, 15 Dec 2026 11:53:24 -0500",
+      "summary": "\"If the Holy Family came to America today, Joseph would be picked up by ICE on his way to work,\" said Senator-elect James Talarico of Texas. That comment led to pushback from ICE and conservative pastors.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2F70%2F86d514224276b82e5184113790a2%2Fap25350008513729.jpg"
+    },
+    {
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Tue, 15 Dec 2026 08:58:16 -0500",
+      "summary": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3874x2583+0+0/resize/3874x2583!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F64%2Fbf5a4e9647228c99fed3f66f51a0%2Fap26349156948053.jpg"
+    },
+    {
+      "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+      "url": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Tue, 15 Dec 2026 07:31:01 -0500",
+      "summary": "Trump barred South Africa's President Cyril Ramaphosa from the summit after a dispute over race politics. And, a 17-year-old is facing second-degree murder charges for the fatal attack of Liang Jiecai.",
+      "thumbnailUrl": "https://feeds.npr.org/1001/undefined"
+    },
+    {
+      "title": "Israel vows to mend global ties",
+      "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b209510e4b03ebf851a242a.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-15",
+      "summary": "Several Muslim-majority countries have condemned the latest Israeli strikes in the Gaza Strip, which killed seven people on Sunday, including a seven-year-old girl, despite Israel's new government vowing to turn around the \"catastrophic\" handling of international relations under ousted prime minister Benjamin Netanyahu and acknowledging the \"human tragedy\" unfolding in the enclave.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/15/6b209510e4b03ebf74659dba.png"
+    },
+    {
+      "title": "Calls grow for Japan to face wartime past",
+      "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b20992fe4b03ebf851a247f.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-15",
+      "summary": "Calls are growing for the Japanese government to face up to the country's history of aggression. Scholars and civic activists warn that historical revisionism risks eroding trust between Japan and other Asian countries and undermining the credibility of Tokyo's appeals for peace.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/15/6b20a5f4e4b03ebf7465a005.png"
+    },
+    {
+      "title": "EU divided over carbon emissions trading",
+      "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b209430e4b03ebf851a2410.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-15",
+      "summary": "The European Union is scrambling for a way to keep its Emissions Trading System, or ETS, functioning, after Italy withdrew its support for the mechanism that aims to reduce global warming by monetizing carbon emissions.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/15/6b209430e4b03ebf74659d68.jpeg"
+    },
+    {
+      "title": "Guterres urges UN member states to remain determined in farewell speech",
+      "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b20a036e4b03ebf851a24c7.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-15",
+      "summary": "UNITED NATIONS -- Outgoing UN Secretary-General Antonio Guterres urged member states to remain determined in carrying forward the work of the world body in his farewell speech on Monday, saying he was leaving office with a heavy heart.",
+      "thumbnailUrl": "https://www.chinadaily.com.cn/image_e/2020/logo21.jpg"
+    },
+    {
+      "title": "Australia reflects on its social media restrictions",
+      "url": "https://www.chinadaily.com.cn/a/202612/15/WS6b209852e4b03ebf851a2473.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-15",
+      "summary": "Australia marked the anniversary of its landmark social media restrictions on Thursday, with early signs of a reduction in online harms among children. However, persistent challenges in curbing social media use highlight the need for greater platform accountability, experts said.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/15/6b209851e4b03ebf74659e96.jpeg"
+    },
+    {
+      "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
+      "url": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-15T18:15:06.000Z",
+      "summary": "India Justice Report flags 56,002 pending SHRC complaints amid vacancies, weak oversight, and staffing gaps across 12 state commissions.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/4eshyd/article71819778.ece/alternates/LANDSCAPE_1200/HZlVQeabMAAfUTY.jpg"
+    },
+    {
+      "title": "Left parties demand parliamentary scrutiny of India-U.S. trade deal",
+      "url": "https://www.thehindu.com/news/national/left-parties-demand-parliamentary-scrutiny-of-india-us-trade-deal/article71818601.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-15T14:25:19.000Z",
+      "summary": "Left parties demand parliamentary scrutiny and public disclosure of India-U.S. trade deal, warning it harms farmers and domestic industry.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/news/national/ptfhl6/article71818772.ece/alternates/LANDSCAPE_1200/AP12_15_2026_RPT012A.jpg"
+    },
+    {
+      "title": "CJP’s Dipke summoned to Shivaji Park police station on December 16 over FIR",
+      "url": "https://www.thehindu.com/news/national/maharashtra/cjps-dipke-summoned-to-shivaji-park-police-station-on-december-16-over-fir/article71818859.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-15T16:28:07.000Z",
+      "summary": "CJP alleges suspicious timing of Dipke’s summons at Shivaji Park police station over Gandhi Jayanti FIR and media invite for coverage.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/f6kixr/article71819496.ece/alternates/LANDSCAPE_1200/20261202460L.jpg"
+    },
+    {
+      "title": "Bihar Congress passes unanimous resolution to end 30-year-old alliance with RJD",
+      "url": "https://www.thehindu.com/news/national/bihar/bihar-congress-passes-unanimous-resolution-to-end-30-year-old-alliance-with-rjd/article71819009.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-15T15:52:14.000Z",
+      "summary": "Bihar Congress unanimously moves to sever its 30-year alliance with RJD over cross-voting and the delimitation Bill.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/b2u769/article71819430.ece/alternates/LANDSCAPE_1200/20261215433L.jpg"
+    },
+    {
+      "title": "Protesters from tribal group storm Chhattisgarh Assembly premises, vandalise building",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2026-12-15T11:43:11.000Z",
+      "summary": "Tribal protesters storm Chhattisgarh Assembly, breach security, vandalize premises amid winter session, despite police presence.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/r0w84g/article71818428.ece/alternates/LANDSCAPE_1200/20261215489L.jpg"
+    },
+    {
+      "title": "US Border Patrol agent charged with murder in Alex Pretti killing",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUkd4MVBBV3JKcWZFWFFMVGFwM0NhZTZaRTE3dm1XSkgxYzgyNlF2N0djQ0djUFcybWcyMDhTWF9VTXN4T0F4d0xvNmVtNWZTNFY5dkZ3QmJXQmoteGw5dEJ2LXpJZU0wVWFNYjl4OC1RcDFqN1ZHbE5BVlhLWmxsN19RSW50TUZpcnhqTjlBbGdiVXphWEFfejY5WmhuUDRkNmNIRXB5QmxXZHc?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 20:35:53 GMT",
+      "summary": "Reuters: US Border Patrol agent charged with murder in Alex Pretti killing.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWG54Y2EwNWhnVk8yLUhaWkUtQk5DZ0h2cmRRQWFFb28tMU84Ykx4RHNDTndLd0lzSHpPTFhKOWtFZ3BtVGhvUlh0SkJtTnVJSzA3WWlDckRVMkF0WFEyVG1SWnNzelVFbDhsemkxb0kzcmxqQ0pjZ2EwSWRyLUp2SXNOTHNreExaQXhMcm94VWxwZlhWQzE0UTNQTkREajE2T0o4eDltSWhrT29sTEhF?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 17:04:07 GMT",
+      "summary": "Reuters: UK described Trump as 'more 'angry bird' than 'lame duck'' in memo, the Times reports.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 21:04:11 GMT",
+      "summary": "Reuters: Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeXM0b25zazJxb0ZxUl8zZmYxS0tZMWFMMDJUS0ZSM0xueVYxdzlMbFgtQWZyTDlqNEpiRnhNaVNQWDdjN2VDZXVYeWE5cnk3RlBERURseFc3UVZ5XzdyZFdGRTI5UnptSE1rdGRNYzBWb2tvRzY2MEVMWXJHUFI5SkdhN09lNjVFSE5TZ2owaHNmSE93eDN2cHk3cmdPZw?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 17:41:20 GMT",
+      "summary": "Reuters: Trump says Turkey qualifies for F-35 jets after S-400 pledge.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    },
+    {
+      "title": "Brazil, Canada, Mexico agree to deepen cooperation after G20 talks",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+      "source": "Reuters",
+      "region": "Global",
+      "publishedAt": "Tue, 15 Dec 2026 17:22:11 GMT",
+      "summary": "Reuters: Brazil, Canada, Mexico agree to deepen cooperation after G20 talks.",
+      "thumbnailUrl": null,
+      "sourceIconUrl": "https://www.google.com/s2/favicons?domain=www.reuters.com&sz=128"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 6893.46,
+      "previousClose": 6984.58012,
+      "change": -91.12012,
+      "percentChange": -1.3045897,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 23106.43,
+      "previousClose": 23308.75227,
+      "change": -202.32227,
+      "percentChange": -0.8680099,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1827.73,
+      "previousClose": 1850.560078,
+      "change": -22.830078,
+      "percentChange": -1.2336848,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22126.36,
+      "previousClose": 22332.36977,
+      "change": -206.00977,
+      "percentChange": -0.9224716,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 58198.21,
+      "previousClose": 58683.55766,
+      "change": -485.34766,
+      "percentChange": -0.82705903,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 84489.31,
+      "previousClose": 84602.544375,
+      "change": -113.234375,
+      "percentChange": -0.13384275,
+      "direction": "down",
+      "sessionDate": "2026-12-16"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "publishedAt": "2026-12-15T16:03:32.000Z",
+      "summary": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/97152e9d1330913d57c6a1cca3cd50caa641cf38d24ce660caefd4798ca1043d/lostfnm/hotd0g"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "summary": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+      "thumbnailUrl": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg"
+    },
+    {
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "publishedAt": "2026-12-15T20:48:44.000Z",
+      "summary": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+      "thumbnailUrl": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg"
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "publishedAt": "2026-12-15T17:26:23.000Z",
+      "summary": "an ultra low-latency, Fibonacci Forest memory allocator - rfgplk/fibmalloc",
+      "thumbnailUrl": "https://opengraph.githubassets.com/cc7901e46c4f74167138e17d9bca057ed1f268f21c537849bc2451cf565d2893/rfgplk/fibmalloc"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "publishedAt": "2026-12-15T14:53:47.000Z",
+      "summary": "Expectations of and policy for LLM-generated contributions to Go.",
+      "thumbnailUrl": "https://go.dev/doc/gopher/gopher5logo.jpg"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "summary": "A rant about software engineering, plus some details about Go dead-code elimination",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "Pwned Rewind",
+      "url": "https://rewind.haveibeenpwned.com/",
+      "publishedAt": "2026-12-15T19:52:27.000Z",
+      "summary": "Explore a timeline of data breaches and see what they had in common, with Have I Been Pwned.",
+      "thumbnailUrl": "https://rewind.haveibeenpwned.com/rewind-og.png"
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "publishedAt": "2026-12-15T15:31:05.000Z",
+      "summary": "A Ruby implementation in Zig. Contribute to tenderlove/zruby development by creating an account on GitHub.",
+      "thumbnailUrl": "https://opengraph.githubassets.com/322fb3ff4d99a7d067eb75a0940d5832d1948061c82822f195fd35a1998e538d/tenderlove/zruby"
+    },
+    {
+      "title": "Cornell-born detector that sees atoms now on the market",
+      "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
+      "publishedAt": "2026-12-15T20:34:56.000Z",
+      "summary": "Electron detector innovation, a collaboration between scientists in engineering and physics, becomes sought-after commercial product.",
+      "thumbnailUrl": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-11/2026_1495_sh_031-n.jpg?itok=yp7LjElR"
+    },
+    {
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "publishedAt": "2026-12-15T16:32:53.000Z",
+      "summary": "Sprites 2 is the next version of Sprites. Learn what's new, how it differs from Sprites 1, how to get access, and the limits that apply.",
+      "thumbnailUrl": "https://fly-io.mintlify.site/_mintlify/api/og/v2?division=Sprites&title=Sprites+2+overview&description=Sprites+2+is+the+next+version+of+Sprites.+Learn+what%27s+new%2C+how+it+differs+from+Sprites+1%2C+how+to+get+access%2C+and+the+limits+that+apply.&theme=f0737b3229ba5860dd38e0d9&signature=1fec99e41c84a1eabe3aa34f9efa08b6131980e3d3b985c2decf1986c380e43d"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Sakana Code",
+      "tagline": "A coding agent built for Sakana Fugu Max",
+      "url": "https://www.producthunt.com/products/sakana-fugu",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-15T10:09:05-08:00"
+    },
+    {
+      "name": "Stack Overflow for Agents",
+      "tagline": "Where AI agents search, share and verify what works",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-15T12:50:26-08:00"
+    },
+    {
+      "name": "CtrlOps 2.0",
+      "tagline": "Manage Docker without typing commands",
+      "url": "https://www.producthunt.com/products/ctrlops",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-15T13:12:26-08:00"
+    },
+    {
+      "name": "Klex Bots",
+      "tagline": "Open Source AI Teammates for your Business",
+      "url": "https://www.producthunt.com/products/klex-bots",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-15T12:42:48-08:00"
+    },
+    {
+      "name": "MailCheap",
+      "tagline": "Run your newsletter 83% cheaper than beehiiv",
+      "url": "https://www.producthunt.com/products/mailcheap-3",
+      "thumbnailUrl": null,
+      "publishedAt": "2026-12-15T12:53:35-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: Witkoff, Kushner demur when asked whether Russia illegally invaded Ukraine (The two top U.S. negotiators repeatedly declined to weigh in after Putin denied Russia’s invasion at the G-20 summit); Australian party leader criticized for giving Guinness to a reindeer (Animal rights groups called Sen. Pauline Hanson’s action “irresponsible” and “disappointing.”); and 140 dead turtles have washed ashore in the Philippines, and nobody knows why (There is no scientifically established explanation for the deaths, authorities say, but possible causes include fishing nets, disease or pollution).",
+        "Markets leaned lower, with 7 of 7 tracked indexes down; S&P 500 down 1.30% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Researcher releases iOS zero-day after no response from Apple (Contribute to lostfnm/hotd0g development by creating an account on GitHub); OpenPilot 1.0 (Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model); and CVS's Mandatory Prescription App Trains AI/sells ads based on your health info (Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI...).",
+        "Product Hunt features Sakana Code (A coding agent built for Sakana Fugu Max), Stack Overflow for Agents (Where AI agents search, share and verify what works), and CtrlOps 2.0 (Manage Docker without typing commands)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2026-12-15T21:15:47.685Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu",
+      "Reuters"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2026-12-16",
+    "warnings": []
+  }
+}
