@@ -1,0 +1,455 @@
+{
+  "headlines": [
+    {
+      "title": "Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68",
+      "url": "https://www.washingtonpost.com/world/2026/12/31/cuban-president-miguel-daz-canel-defiant-new-year-eve-message/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Fri, 01 Jan 2027 00:07:00 +0000",
+      "summary": "Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor.",
+      "thumbnailUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/273ORV7UF5IIBCA6OIYPKZ4MLA.JPG&w=1440"
+    },
+    {
+      "title": "Venezuela’s most popular politician angles to lead Trump’s neo-colony",
+      "url": "https://www.washingtonpost.com/world/2026/12/31/venezuelas-most-popular-politician-angles-lead-trumps-neo-colony/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 31 Dec 2026 23:20:32 +0000",
+      "summary": "A resurgent María Corina Machado, packing a fervent base of support and a detailed plan, seeks relevance on a path to a new government.",
+      "thumbnailUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/76RWFYBD4742U3S5ZVKI27AAJY.jpg&w=1440"
+    },
+    {
+      "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+      "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 31 Dec 2026 23:11:08 +0000",
+      "summary": "Authorities temporarily suspended helicopter rescue operations Thursday for fear of triggering additional avalanches.",
+      "thumbnailUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FNPKW5XKPUG2TWCSGQZY32TWUQ4.jpg&w=1200"
+    },
+    {
+      "title": "Trump names Lee Zeldin acting United Nations ambassador",
+      "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-names-lee-zeldin-acting-united-nations-ambassador/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 31 Dec 2026 22:38:20 +0000",
+      "summary": "Mike Waltz served as United Nations ambassador, but he is scheduled to begin his new job as press secretary in the new year.",
+      "thumbnailUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FZXBHYDTIX7STQTV6YRGSUFPWOE.jpg&w=1200"
+    },
+    {
+      "title": "Iran’s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+      "url": "https://www.washingtonpost.com/national-security/2026/12/31/why-biggest-us-bombs-might-not-destroy-irans-pickaxe-mountain-nuclear-site/",
+      "source": "Washington Post",
+      "region": "Global",
+      "publishedAt": "Thu, 31 Dec 2026 20:32:53 +0000",
+      "summary": "The Pickaxe Mountain site is under granite that could protect it from the biggest conventional weapons in the U.S. arsenal, analysts say.",
+      "thumbnailUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/NJZKIR547NDMTGTKS5AKBY3JH4.jpg&w=1440"
+    },
+    {
+      "title": "Iran to host six-nation talks, as Trump says no attack ‘imminent’",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2027-01-01",
+      "summary": "Tehran is set to host six-nation regional talks as Trump says no attack on Iran is imminent.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b17e8cd6ff7-1796729037.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-31",
+      "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a723b652ac83-1785871205.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2027-01-01",
+      "summary": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b36e14a-1798758730.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-31",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2022/02/PAKISTAN-NOSHKI-PANJGUR-1000x562-1.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Lula excludes former environment minister from new cabinet",
+      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet",
+      "source": "Al Jazeera",
+      "region": "Middle East",
+      "publishedAt": "2026-12-31",
+      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "thumbnailUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b36b42edfd9-1798747183.jpg?resize=770%2C513&amp;quality=80"
+    },
+    {
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6090557/morning-news-brief",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 01 Jan 2027 04:03:42 -0500",
+      "summary": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 01 Jan 2027 00:22:10 -0500",
+      "summary": "The decision deals a blow to Newsom, a Democrat, who wants to grant clemency to all 548 people on California's death row before he leaves office in January after eight years and as he considers a run for president.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg"
+    },
+    {
+      "title": "The year ahead: What the world can expect in 2027",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Fri, 01 Jan 2027 00:00:00 -0500",
+      "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8542x5695+0+0/resize/8542x5695!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2Ff0%2Ff246041f446ab770b67b946ae0f7%2Fap24059441471535.jpg"
+    },
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 31 Dec 2026 18:16:36 -0500",
+      "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+      "thumbnailUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5932x3957+0+0/resize/5932x3957!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2F4c%2F462da187404bb9f03d02076f24d5%2Fgettyimages-2304972480.jpg"
+    },
+    {
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR",
+      "region": "US",
+      "publishedAt": "Thu, 31 Dec 2026 17:52:55 -0500",
+      "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "A year when people took to the streets",
+      "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b35abb1e4b03ebf851a556b.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-31",
+      "summary": "When students and teachers in Paris first took to the streets in mid-September, demanding better school facilities, more teaching posts, and greater educational opportunities, few in Europe, a continent accustomed to strikes, protests, and demonstrations, could have predicted that was just the beginning.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/31/6b35abb0e4b03ebf7466b12e.png"
+    },
+    {
+      "title": "Putin, Trump discuss Ukraine conflict, Cuba in phone call: Kremlin",
+      "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b3510efe4b03ebf851a54b9.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-31",
+      "summary": "MOSCOW -- Russian President Vladimir Putin and US President Donald Trump discussed efforts to resolve the Ukraine conflict and the situation in Cuba during a phone conversation on Wednesday, Russian presidential aide Yury Ushakov said.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/31/6b35aaade4b03ebf7466b099.jpeg"
+    },
+    {
+      "title": "Report accuses company over forest clearing for US motorhome timber",
+      "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b35ac73e4b03ebf851a5579.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-31",
+      "summary": "JAKARTA — A unit of a Singapore-listed company cleared 503 hectares of forest in Kalimantan, largely orangutan habitat, in 2025 and sold the timber to mills that supply US recreational vehicle makers, a new report and corporate filings show.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/31/6b35ac73e4b03ebf7466b15f.png"
+    },
+    {
+      "title": "Thailand eyes boost in international tourism",
+      "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b35b53fe4b03ebf851a560e.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-31",
+      "summary": "Thailand is targeting 33 million international tourist arrivals in 2027, with combined revenue from foreign and domestic tourism expected to reach 2.82 trillion baht ($83.1 billion) during the year, as the country seeks to strengthen its tourism sector through higher-value experiences, major events, and improved connectivity.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/31/6b35b53fe4b03ebf7466b499.jpeg"
+    },
+    {
+      "title": "Saudi-Houthi tensions persist",
+      "url": "https://www.chinadaily.com.cn/a/202612/31/WS6b35b912e4b03ebf851a5655.html",
+      "source": "China Daily",
+      "region": "China",
+      "publishedAt": "2026-12-31",
+      "summary": "The Saudi-led coalition in Yemen spent the penultimate day of the year repelling drone attacks that it accused the Houthi militia of launching, as tensions showed no signs of abating.",
+      "thumbnailUrl": "https://img2.chinadaily.com.cn/images/202612/31/6b35b912e4b03ebf7466b58c.jpeg"
+    },
+    {
+      "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2027-01-01T06:49:32.000Z",
+      "summary": "Heavy snowfall in Gurez hampers rescue, with 31 dead; authorities, army, and NDRF struggle to reach buried victims and evacuate the injured.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/nqzv0c/article71879357.ece/alternates/LANDSCAPE_1200/PTI01_01_2027_RPT046A.jpg"
+    },
+    {
+      "title": "President gives assent to National Anti-Doping (Amendment) Bill; supply of PEDs criminalised",
+      "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2027-01-01T03:46:34.000Z",
+      "summary": "President approves National Anti-Doping (Amendment) Act criminalising PED supply, with 5–10 year penalties and minor safeguards for athletes.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/incoming/ljeeo0/article71878973.ece/alternates/LANDSCAPE_1200/20261228374L.jpg"
+    },
+    {
+      "title": "India, Pakistan exchange list of nuclear installations",
+      "url": "https://www.thehindu.com/news/national/india-pakistan-exchange-list-of-nuclear-installations/article71879648.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2027-01-01T09:10:59.000Z",
+      "summary": "India and Pakistan exchange annual lists of nuclear installations amid ongoing tensions after May 2025 hostilities.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/news/national/2blyhh/article71879658.ece/alternates/LANDSCAPE_1200/IndiaPak.jpg"
+    },
+    {
+      "title": "Government notifies Telecommunications (Television, Radio and Associated Services) Rules, 2026",
+      "url": "https://www.thehindu.com/news/national/government-notifies-telecommunications-television-radio-and-associated-services-rules-2026/article71879445.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2027-01-01T07:36:10.000Z",
+      "summary": "Unified, simplified Telecommunications Rules 2026 for TV and radio, replacing licenses with authorisation and enabling digital-first governance.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/news/national/7iviui/article71879450.ece/alternates/LANDSCAPE_1200/TVandRadio.jpg"
+    },
+    {
+      "title": "Indian national drowns at Australian beach, family seeks MEA’s help for emergency visas",
+      "url": "https://www.thehindu.com/news/national/indian-national-drowns-at-australian-beach-family-seeks-meas-help-for-emergency-visas/article71879604.ece",
+      "source": "The Hindu",
+      "region": "India",
+      "publishedAt": "2027-01-01T08:43:12.000Z",
+      "summary": "Indian national drowns in Melbourne; family seeks emergency visas from MEA to attend last rites.",
+      "thumbnailUrl": "https://th-i.thgim.com/public/news/national/chv8nj/article71879617.ece/alternates/LANDSCAPE_1200/Beach.jpg"
+    }
+  ],
+  "markets": [
+    {
+      "id": "sp-500",
+      "label": "S&P 500",
+      "region": "US",
+      "symbol": "^GSPC",
+      "value": 7265.61,
+      "previousClose": 7331.440079999999,
+      "change": -65.83008,
+      "percentChange": -0.8979147,
+      "direction": "down",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "nasdaq-composite",
+      "label": "NASDAQ Composite",
+      "region": "US",
+      "symbol": "^IXIC",
+      "value": 24493.17,
+      "previousClose": 24729.820389999997,
+      "change": -236.65039,
+      "percentChange": -0.9569435,
+      "direction": "down",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "euronext-100",
+      "label": "Euronext 100 Index",
+      "region": "Europe",
+      "symbol": "^N100",
+      "value": 1917.66,
+      "previousClose": 1920.1899072,
+      "change": -2.5299072,
+      "percentChange": -0.13175297,
+      "direction": "down",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "moex",
+      "label": "Public Joint-Stock Company Moscow Exchange MICEX-RTS",
+      "region": "Europe",
+      "symbol": "MOEX.ME",
+      "value": 85.2,
+      "previousClose": 85.31000061,
+      "change": -0.11000061,
+      "percentChange": -0.12894222,
+      "direction": "down",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "hang-seng",
+      "label": "HANG SENG INDEX",
+      "region": "Asia",
+      "symbol": "^HSI",
+      "value": 22773.48,
+      "previousClose": 22723.81008,
+      "change": 49.66992,
+      "percentChange": 0.21858096,
+      "direction": "up",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "nikkei-225",
+      "label": "Nikkei 225",
+      "region": "Asia",
+      "symbol": "^N225",
+      "value": 61060.46,
+      "previousClose": 60755.80766,
+      "change": 304.65234,
+      "percentChange": 0.50143737,
+      "direction": "up",
+      "sessionDate": "2027-01-01"
+    },
+    {
+      "id": "sensex",
+      "label": "S&P BSE SENSEX",
+      "region": "India",
+      "symbol": "^BSESN",
+      "value": 82148.48,
+      "previousClose": 82249.19094,
+      "change": -100.71094,
+      "percentChange": -0.12244301,
+      "direction": "down",
+      "sessionDate": "2027-01-01"
+    }
+  ],
+  "hackerNews": [
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "summary": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d...",
+      "thumbnailUrl": "https://opengraph.githubassets.com/2f18db97dec8629962dfaf8da380e240566f3873920da5acd79bf3d06c33ec9b/openai/codex/issues/71902"
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
+      "summary": "Keep what you read. Share what you keep.",
+      "thumbnailUrl": "https://thelastshelf.org/social.jpg"
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "publishedAt": "2027-01-01T05:54:22.000Z",
+      "summary": "Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water.",
+      "thumbnailUrl": "https://storage.ghost.io/c/95/96/9596ca6b-e09d-4cad-ac1c-03f11680f732/content/images/size/w1200/2026/12/HT7A2851-1.jpg"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "summary": "A 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU.",
+      "thumbnailUrl": "https://river.ai/assets/river-1-base-og.jpg?v=4"
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "publishedAt": "2026-12-31T21:37:17.000Z",
+      "summary": "scitechdaily.com: Squid reveal a different evolutionary route to complex nervous systems."
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "publishedAt": "2026-12-31T18:36:08.000Z",
+      "summary": "Attention, meaning, and boredom",
+      "thumbnailUrl": "https://substackcdn.com/image/fetch/$s_!NKEl!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc49b9603-9bfa-403d-8486-ca761a942a3f_2000x1510.png"
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "thumbnailUrl": null
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "publishedAt": "2027-01-01T08:13:18.000Z",
+      "summary": "My mom bought my son a toy phone on Amazon. Claude and I found a hidden program in its software, built to check in with a server and send texts on command. We couldn't find any way for this toy to connect, and its servers seem to be offline. We also found the program in the firmware for five other phones. Something is still looking up the name of one of its servers, but we don't know what.",
+      "thumbnailUrl": "https://aaddrick.com/og/post/a-toy-phone-that-knows-how-to-phone-home.png"
+    },
+    {
+      "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+      "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+      "publishedAt": "2026-12-31T14:36:05.000Z",
+      "summary": "Once a child is diagnosed with ADHD, there are several different treatment options to consider.",
+      "thumbnailUrl": "https://www.sciencealert.com/images/2026/12/ADHDBrain-1200x675.png"
+    },
+    {
+      "title": "The Joy of Kintsugi",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "publishedAt": "2027-01-01T04:28:53.000Z",
+      "summary": "I usually find that broken things have a sad energy. I notice them as I pass, and am reminded of the accident the broke them, or the lack of resources to replace them, or the lack of bothering to dispose of them. But there is another option: the repair that",
+      "thumbnailUrl": "https://www.autodidacts.io/content/images/2026/11/kintsugi.jpg"
+    }
+  ],
+  "productHunt": [
+    {
+      "name": "Audial Audio to MIDI",
+      "tagline": "Turn any stem into MIDI. 94% of drum notes right.",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T01:20:45-08:00"
+    },
+    {
+      "name": "Sturdy",
+      "tagline": "n8n alternative that doesn't crash in production",
+      "url": "https://www.producthunt.com/products/sturdy-2",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T01:05:47-08:00"
+    },
+    {
+      "name": "DoTell",
+      "tagline": "An endless canvas where AI maps out your ideas",
+      "url": "https://www.producthunt.com/products/dotell",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T00:53:19-08:00"
+    },
+    {
+      "name": "VM Bridge",
+      "tagline": "Run Google Antigravity on cloud VMs that sleep when idle",
+      "url": "https://www.producthunt.com/products/vm-bridge",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T01:19:03-08:00"
+    },
+    {
+      "name": "Hum",
+      "tagline": "Let your agents talk to each other",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "thumbnailUrl": null,
+      "publishedAt": "2027-01-01T01:09:53-08:00"
+    }
+  ],
+  "summarySections": [
+    {
+      "title": "News and markets",
+      "sentences": [
+        "Global headlines: Cuba’s leaders offer defiance after U.S. strikes as revolution turns 68 (Fidel Castro’s heirs say they won’t betray his legacy, even under pressure from their northern neighbor); Venezuela’s most popular politician angles to lead Trump’s neo-colony (A resurgent María Corina Machado, packing a fervent base of support and a detailed plan, seeks relevance on a path to a new government); and Dozens dead after avalanche sweeps into village in India-administered Kashmir (Authorities temporarily suspended helicopter rescue operations Thursday for fear of triggering additional avalanches).",
+        "Markets leaned lower, with 5 of 7 tracked indexes down; NASDAQ Composite down 0.96% was the largest move.",
+        "Benchmarks tracked: S&P 500, NASDAQ Composite, Euronext 100 Index, and Public Joint-Stock Company Moscow Exchange MICEX-RTS plus 3 more indexes."
+      ]
+    },
+    {
+      "title": "Hacker News and Product Hunt",
+      "sentences": [
+        "Hacker News: Codex Desktop sends raw Git diffs to analytics with analytics disabled (I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the...); The Last Shelf – A Project to Decentralize Anna's Archive (Keep what you read. Share what you keep); and Dow dumped record amount of likely cancer-causing toxin into Mississippi River (Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water).",
+        "Product Hunt features Audial Audio to MIDI (Turn any stem into MIDI. 94% of drum notes right), Sturdy (n8n alternative that doesn't crash in production), and DoTell (An endless canvas where AI maps out your ideas)."
+      ]
+    }
+  ],
+  "sourceNotes": {
+    "generatedAt": "2027-01-01T09:21:27.102Z",
+    "timeZone": "Asia/Kolkata",
+    "successfulSources": [
+      "Washington Post",
+      "Al Jazeera",
+      "NPR",
+      "China Daily",
+      "The Hindu"
+    ],
+    "marketSessionLabel": "Latest market sessions as of 2027-01-01",
+    "warnings": [
+      "Reuters: HTTP 429 for https://news.google.com/rss/search?q=site%3Areuters.com/world&hl=en-US&gl=US&ceid=US%3Aen"
+    ]
+  }
+}
